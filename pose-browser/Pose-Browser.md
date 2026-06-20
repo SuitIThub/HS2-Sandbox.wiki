@@ -10,9 +10,9 @@ Browse, tag, favorite, save, apply, and manage poses from **`UserData/studio/pos
 
 Open from the **pose icon** on the Studio left toolbar.
 
-![Pose Browser icon on the Studio left toolbar](images/pose-browser/pb-01-toolbar-icon.png)
+![Green Pose Browser button on the Studio left toolbar](images/pose-browser/pb-01-toolbar-icon.png)
 
-> Studio left toolbar with module icons; the **female silhouette** icon (third row from the bottom, center) opens Pose Browser.
+> Studio left toolbar with module icons; the **green** button with a falling-person silhouette (right column, row above Wiki) opens Pose Browser — not the white female head icon beside it.
 
 ## Table of contents
 
