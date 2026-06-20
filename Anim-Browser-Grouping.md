@@ -17,4 +17,6 @@ Select grouped card → **Ungroup** — splits back to separate animations. Orig
 
 Gender (m/f) and phase (in/loop/out) guessed from names — always editable in review.
 
-→ [Review panel](Anim-Browser-Review-Panel) · [Applying animations](Anim-Browser-Applying-Animations)
+---
+
+**Navigation:** [← Playback controls](Anim-Browser-Playback-Controls) · [Anim Browser](Anim-Browser) · [Next: Merging categories →](Anim-Browser-Merging-Categories)

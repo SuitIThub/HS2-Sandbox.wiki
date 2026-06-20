@@ -43,11 +43,13 @@ Workflow: apply group → arrange characters → **Save positions…**
 - Capture one PNG per member; non-focus characters in Studio **simple color**
 - Same character count and gender rules as multi-apply
 
-→ [Thumbnails](Pose-Browser-Thumbnails) · [Multi-character apply](Pose-Browser-Multi-Character-Apply)
-
 ## Move / copy / export
 
 - **Move… / Copy…** — ungrouped poses, or **one full group** (all members)
 - **Export…** from group bar includes group metadata (offsets, heights when saved)
 
-→ [Pose Browser](Pose-Browser)
+See also: [Thumbnails](Pose-Browser-Thumbnails) · [Multi-character apply](Pose-Browser-Multi-Character-Apply)
+
+---
+
+**Navigation:** [← Grid & selection](Pose-Browser-Grid-and-Selection) · [Pose Browser](Pose-Browser) · [Next: Multi-character apply →](Pose-Browser-Multi-Character-Apply)

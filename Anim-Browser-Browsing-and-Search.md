@@ -30,4 +30,6 @@ Filters selected sub-category by animation name. If **sub-category name** matche
 
 Options → **Hide non-Studio animation lists** (default **on**) hides odd H-scene-only entries (e.g. Group 101 / Category 2018). Turn off to see everything.
 
-→ [Anim Browser](Anim-Browser) · [Merging categories](Anim-Browser-Merging-Categories)
+---
+
+**Navigation:** [← Getting started](Anim-Browser-Getting-Started) · [Anim Browser](Anim-Browser) · [Next: Applying animations →](Anim-Browser-Applying-Animations)

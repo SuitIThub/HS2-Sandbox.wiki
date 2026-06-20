@@ -46,4 +46,6 @@ Position/scale adjusted for current character object scale and body height. **Or
 
 **`pose_items.tsv`** (v5) under `BepInEx/config/com.hs2.sandbox/`. Keys = pose path relative to library root. Not embedded in pose PNG/DAT files.
 
-→ [Pose Browser](Pose-Browser) · [Configuration](Configuration-and-Data-Files)
+---
+
+**Navigation:** [← Pose stash](Pose-Browser-Stash) · [Pose Browser](Pose-Browser) · [Next: Import/export ZIP →](Pose-Browser-Import-Export-ZIP)

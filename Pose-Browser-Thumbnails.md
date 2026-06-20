@@ -31,4 +31,6 @@ Configure in **Options** or BepInEx → Pose Browser → **Auto capture delay**.
 
 **Update Pose** (single selection) can optionally regenerate thumbnail when overwriting file from scene.
 
-→ [Pose Browser](Pose-Browser) · [Options & data](Pose-Browser-Options-and-Data)
+---
+
+**Navigation:** [← Import/export ZIP](Pose-Browser-Import-Export-ZIP) · [Pose Browser](Pose-Browser) · [Next: Options & data →](Pose-Browser-Options-and-Data)

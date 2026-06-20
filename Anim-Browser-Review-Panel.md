@@ -25,4 +25,6 @@ No auto-bundled cards — merge/join still valid. Click **Confirm** for combined
 
 When joining male + female sub-categories that can pair, review may show cards after join applies.
 
-→ [Grouping](Anim-Browser-Grouping) · [Merging categories](Anim-Browser-Merging-Categories)
+---
+
+**Navigation:** [← Merging categories](Anim-Browser-Merging-Categories) · [Anim Browser](Anim-Browser) · [Next: Characters & options →](Anim-Browser-Characters-and-Options)

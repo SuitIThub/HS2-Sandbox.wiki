@@ -10,6 +10,20 @@ Browse Studio's **animation catalog**, apply animations, reorganize categories, 
 
 Open from the **anim icon** on the Studio left toolbar.
 
+## Table of contents
+
+Read this guide in order, or jump to a topic:
+
+1. [Overview](#what-it-does) (this page)
+2. [Getting started](Anim-Browser-Getting-Started)
+3. [Browsing & search](Anim-Browser-Browsing-and-Search)
+4. [Applying animations](Anim-Browser-Applying-Animations)
+5. [Playback controls](Anim-Browser-Playback-Controls)
+6. [Grouping animations](Anim-Browser-Grouping)
+7. [Merging categories & groups](Anim-Browser-Merging-Categories)
+8. [Review panel](Anim-Browser-Review-Panel)
+9. [Characters & options](Anim-Browser-Characters-and-Options)
+
 ## What it does
 
 - Category tree: **groups → sub-categories → animations**
@@ -34,19 +48,6 @@ Open from the **anim icon** on the Studio left toolbar.
 | **Characters pane** | Priority list |
 | **Review pane** | Confirm merges/groups before applying |
 
-## Detailed guides
-
-| Topic | Page |
-|-------|------|
-| First steps | [Getting started](Anim-Browser-Getting-Started) |
-| Tree & search | [Browsing & search](Anim-Browser-Browsing-and-Search) |
-| Click to apply | [Applying animations](Anim-Browser-Applying-Animations) |
-| Speed, loop, float | [Playback controls](Anim-Browser-Playback-Controls) |
-| Bundle into cards | [Grouping](Anim-Browser-Grouping) |
-| Tree merges | [Merging categories](Anim-Browser-Merging-Categories) |
-| Pre-confirm UI | [Review panel](Anim-Browser-Review-Panel) |
-| Priority & settings | [Characters & options](Anim-Browser-Characters-and-Options) |
-
 ## HS2 hover preview
 
 On HS2 only, hovering animation cards can show a **3D preview** via `AnimPreviewStage` (embedded rig + GL renderer). Not available on KKS/KK builds.
@@ -65,4 +66,6 @@ See [Keyboard shortcuts](Keyboard-Shortcuts).
 3. Click a sub-category on the left
 4. Click an animation to apply
 
-→ [Troubleshooting](Troubleshooting) (Anim Browser section)
+---
+
+**Navigation:** [← Pose Browser — Options & data](Pose-Browser-Options-and-Data) · **Anim Browser** · [Next: Getting started →](Anim-Browser-Getting-Started)

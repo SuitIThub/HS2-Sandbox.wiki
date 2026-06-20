@@ -4,6 +4,14 @@
 
 In the Studio **object/workspace tree**, **middle-click** a nested row to **pin** it. Pinned rows stay visible when parent groups collapse (cyan border). Middle-click again to unpin.
 
+## Table of contents
+
+1. [Usage](#usage)
+2. [How it works](#how-it-works)
+3. [Typical use](#typical-use)
+4. [Configuration](#configuration)
+5. [Troubleshooting](#troubleshooting)
+
 ## Usage
 
 1. Install the module (no icon needed)
@@ -34,4 +42,6 @@ No user config beyond standard BepInEx plugin entry. Middle-click is not rebinda
 | Pin ignored | Use middle-click on a **nested** row |
 | Broken after game update | Harmony targets may need update — report issue |
 
-→ [Troubleshooting](Troubleshooting)
+---
+
+**Navigation:** [← Son Scale](Son-Scale) · **Workspace Tree Lock** · [Next: Notebook →](Notebook)

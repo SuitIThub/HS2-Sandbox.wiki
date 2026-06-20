@@ -38,4 +38,6 @@ First click selects criterion; second click on same row toggles ↑ / ↓.
 
 Filters and sort combine: search/tags narrow the list; sort orders filtered results.
 
-→ [Pose Browser](Pose-Browser) · [Grid & selection](Pose-Browser-Grid-and-Selection)
+---
+
+**Navigation:** [← Folders & library](Pose-Browser-Folders-and-Library) · [Pose Browser](Pose-Browser) · [Next: Grid & selection →](Pose-Browser-Grid-and-Selection)

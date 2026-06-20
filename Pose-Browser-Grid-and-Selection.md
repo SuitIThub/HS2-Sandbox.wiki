@@ -47,4 +47,6 @@ When library poses selected (not import preview):
 | **Delete…** | Backup to `!_AutoBackup` then delete |
 | **Deselect** | Clear selection |
 
-→ [Pose groups](Pose-Browser-Groups) · [Multi-character apply](Pose-Browser-Multi-Character-Apply)
+---
+
+**Navigation:** [← Search, filters & sort](Pose-Browser-Search-Filters-and-Sort) · [Pose Browser](Pose-Browser) · [Next: Pose groups →](Pose-Browser-Groups)

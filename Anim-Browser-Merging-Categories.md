@@ -44,4 +44,6 @@ Same-source-group selection routes to category merge instead of bucket alias.
 
 **Rename…** on any node or card — display name only; original Studio name kept (searchable via tooltip).
 
-→ [Review panel](Anim-Browser-Review-Panel) · [Anim Browser](Anim-Browser)
+---
+
+**Navigation:** [← Grouping](Anim-Browser-Grouping) · [Anim Browser](Anim-Browser) · [Next: Review panel →](Anim-Browser-Review-Panel)

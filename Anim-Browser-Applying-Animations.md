@@ -26,4 +26,6 @@ When several characters are selected, [Characters pane](Anim-Browser-Characters-
 
 Wrong role? Use **m / f** buttons on the card or reorder Characters list.
 
-→ [Playback controls](Anim-Browser-Playback-Controls) · [Anim Browser](Anim-Browser)
+---
+
+**Navigation:** [← Browsing & search](Anim-Browser-Browsing-and-Search) · [Anim Browser](Anim-Browser) · [Next: Playback controls →](Anim-Browser-Playback-Controls)

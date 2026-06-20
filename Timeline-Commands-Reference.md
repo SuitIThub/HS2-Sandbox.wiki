@@ -2,6 +2,18 @@
 
 Command type IDs are defined in `TimelineCommandFactory.Create()`. Each command serializes to JSON in `timeline.json` with a `"type"` field matching these IDs.
 
+## Table of contents
+
+1. [Input simulation](#input-simulation)
+2. [Flow control](#flow-control)
+3. [CopyScript](#copyscript)
+4. [Screenshots](#screenshots)
+5. [Studio / scene](#studio--scene)
+6. [Variables & logic](#variables--logic)
+7. [VNGE](#vnge-requires-modified-vnge)
+8. [Other](#other)
+9. [Adding new commands](#adding-new-commands-developers)
+
 ## Input simulation
 
 | Type ID | Command | Purpose |
@@ -114,4 +126,6 @@ See `.cursor/skills/create-timeline-command/` in the repository:
 2. Register type ID in `TimelineCommandFactory.cs`
 3. Add UI in `ActionTimelineWindow` if needed
 
-→ [Timeline](Timeline)
+---
+
+**Navigation:** [← Timeline](Timeline) · **Timeline commands** · [Next: SearchBarManager →](SearchBarManager)

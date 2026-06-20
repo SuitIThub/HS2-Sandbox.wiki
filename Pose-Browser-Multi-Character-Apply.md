@@ -47,4 +47,6 @@ Poses processed in **grid display order**. Each character gets **at most one pos
 
 **Save Pose** does not use multi-character mapping.
 
-→ [Pose Browser](Pose-Browser) · [Pose groups](Pose-Browser-Groups)
+---
+
+**Navigation:** [← Pose groups](Pose-Browser-Groups) · [Pose Browser](Pose-Browser) · [Next: Pose stash →](Pose-Browser-Stash)

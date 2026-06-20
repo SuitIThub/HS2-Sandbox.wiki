@@ -40,4 +40,6 @@ Prompts for name; writes to:
 
 **Undo / Redo / History** — per-character snapshots when applying from browser. Max entries configurable in BepInEx.
 
-→ [Configuration & data files](Configuration-and-Data-Files) · [Pose Browser](Pose-Browser)
+---
+
+**Navigation:** [← Thumbnails](Pose-Browser-Thumbnails) · [Pose Browser](Pose-Browser) · [Next: Anim Browser →](Anim-Browser)

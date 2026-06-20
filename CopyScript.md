@@ -4,6 +4,15 @@
 
 Connects Studio to an external **CopyScript HTTP API** on your PC for file tracking, counters, lists, and batch rename rules — without leaving the game.
 
+## Table of contents
+
+1. [Opening the window](#opening-the-window)
+2. [Typical workflow](#typical-workflow)
+3. [Features](#features)
+4. [Requirements](#requirements)
+5. [Timeline integration](#timeline-integration)
+6. [Troubleshooting](#troubleshooting)
+
 ## Opening the window
 
 1. Install the CopyScript module + `copy-icon.png`
@@ -50,4 +59,6 @@ See [Timeline commands](Timeline-Commands-Reference).
 | Always offline | Server running? Correct port? Firewall? |
 | Wrong files | Source/destination paths in window |
 
-→ [Timeline](Timeline) · [Troubleshooting](Troubleshooting)
+---
+
+**Navigation:** [← Home](Home) · **CopyScript** · [Next: Timeline →](Timeline)

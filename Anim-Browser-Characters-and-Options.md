@@ -35,4 +35,6 @@ Back up before hand-editing.
 
 Main window can minimize to draggable **AB** chip. Geometry saved per view mode.
 
-→ [Configuration & data files](Configuration-and-Data-Files) · [Anim Browser](Anim-Browser)
+---
+
+**Navigation:** [← Review panel](Anim-Browser-Review-Panel) · [Anim Browser](Anim-Browser) · [Next: Home →](Home)

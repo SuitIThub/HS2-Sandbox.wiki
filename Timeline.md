@@ -4,6 +4,17 @@
 
 An **action timeline** for Studio: ordered steps with **Run**, **Pause**, and **Stop**. Useful for repeatable scene setup, screenshots, CopyScript batches, variable-driven workflows, and light automation.
 
+## Table of contents
+
+1. [Opening the window](#opening-the-window)
+2. [Basic workflow](#basic-workflow)
+3. [Persistence](#persistence)
+4. [Command categories](#command-categories)
+5. [External plugin commands](#external-plugin-commands)
+6. [Sub-timelines & variables](#sub-timelines--variables)
+7. [Mouse position overlay](#mouse-position-overlay)
+8. [Dependencies](#dependencies)
+
 ## Opening the window
 
 1. Install Timeline + `timeline-icon.png`
@@ -65,4 +76,6 @@ Timeline implements `IOverlayDrawable` — optional crosshair overlay for mouse-
 - **CopyScript server** for CopyScript commands
 - Modified external plugins for their respective commands
 
-→ [Timeline commands](Timeline-Commands-Reference) · [CopyScript](CopyScript) · [Configuration](Configuration-and-Data-Files)
+---
+
+**Navigation:** [← CopyScript](CopyScript) · **Timeline** · [Next: Timeline commands →](Timeline-Commands-Reference)

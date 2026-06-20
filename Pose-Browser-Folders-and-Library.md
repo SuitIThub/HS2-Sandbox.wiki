@@ -42,4 +42,6 @@ After **Move…** or **Copy…**:
 4. **All poses** is grayed until Apply/Cancel
 5. **Import** uses the same footer flow
 
-→ [Pose Browser](Pose-Browser) · [Import/export ZIP](Pose-Browser-Import-Export-ZIP)
+---
+
+**Navigation:** [← Pose Browser](Pose-Browser) · [Pose Browser](Pose-Browser) · [Next: Search, filters & sort →](Pose-Browser-Search-Filters-and-Sort)

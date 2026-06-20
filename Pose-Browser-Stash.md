@@ -33,4 +33,6 @@ Floating window: move (title bar), resize (◢). Geometry in **`pose_browser_opt
 | `pose_stash.json` | Entries (base64 blobs), auto-delete flag |
 | `pose_browser_options.json` | Float rect, stashPreferUndocked |
 
-→ [Keyboard shortcuts](Keyboard-Shortcuts) · [Pose Browser](Pose-Browser)
+---
+
+**Navigation:** [← Multi-character apply](Pose-Browser-Multi-Character-Apply) · [Pose Browser](Pose-Browser) · [Next: Pose items →](Pose-Browser-Items)

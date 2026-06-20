@@ -4,6 +4,13 @@
 
 Injects **search fields** onto long Studio UI lists (wear categories, custom lists, etc.) so you can filter items instead of scrolling.
 
+## Table of contents
+
+1. [How it works](#how-it-works)
+2. [Configuration](#configuration)
+3. [Typical use](#typical-use)
+4. [Troubleshooting](#troubleshooting)
+
 ## How it works
 
 - No sidebar button — bars appear automatically on matched Studio panels
@@ -32,4 +39,6 @@ Install when you want search bars without the full all-in-one package, or alongs
 | Bar missing | UI hierarchy changed — update **Additional Parent Paths** |
 | `GameObject.Find` fails | Path wrong; check log; verify exact hierarchy name |
 
-→ [Configuration & data files](Configuration-and-Data-Files) · [Troubleshooting](Troubleshooting)
+---
+
+**Navigation:** [← Timeline commands](Timeline-Commands-Reference) · **SearchBarManager** · [Next: Son Scale →](Son-Scale)

@@ -40,4 +40,8 @@ Import accepts manifest **version 2–7**. Export writes **version 5+** with opt
 | Missing manifest | Invalid pack structure |
 | Path unsafe | `..` or invalid paths in metadata |
 
-→ [Pose ZIP format](Pose-ZIP-Format) · [Folders & library](Pose-Browser-Folders-and-Library)
+See also: [Pose ZIP format](Pose-ZIP-Format)
+
+---
+
+**Navigation:** [← Pose items](Pose-Browser-Items) · [Pose Browser](Pose-Browser) · [Next: Thumbnails →](Pose-Browser-Thumbnails)

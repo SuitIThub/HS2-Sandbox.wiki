@@ -10,6 +10,22 @@ Browse, tag, favorite, save, apply, and manage poses from **`UserData/studio/pos
 
 Open from the **pose icon** on the Studio left toolbar.
 
+## Table of contents
+
+Read this guide in order, or jump to a topic:
+
+1. [Overview](#what-it-does) (this page)
+2. [Folders & library](Pose-Browser-Folders-and-Library)
+3. [Search, filters & sort](Pose-Browser-Search-Filters-and-Sort)
+4. [Grid & selection](Pose-Browser-Grid-and-Selection)
+5. [Pose groups](Pose-Browser-Groups)
+6. [Multi-character apply](Pose-Browser-Multi-Character-Apply)
+7. [Pose stash](Pose-Browser-Stash)
+8. [Pose items](Pose-Browser-Items)
+9. [Import/export ZIP](Pose-Browser-Import-Export-ZIP)
+10. [Thumbnails](Pose-Browser-Thumbnails)
+11. [Options & data](Pose-Browser-Options-and-Data)
+
 ## What it does
 
 - Folder tree + thumbnail grid (**Full / List / Mini** layouts)
@@ -37,21 +53,6 @@ Open from the **pose icon** on the Studio left toolbar.
 
 Window is resizable (bottom-right grip). **Full** layout docks side panels to the right; **List/Mini** are compact modes.
 
-## Detailed guides
-
-| Topic | Page |
-|-------|------|
-| Folder tree & library scope | [Folders & library](Pose-Browser-Folders-and-Library) |
-| Search, tags, sort | [Search, filters & sort](Pose-Browser-Search-Filters-and-Sort) |
-| Grid, selection, apply | [Grid & selection](Pose-Browser-Grid-and-Selection) |
-| Pose groups & layout | [Pose groups](Pose-Browser-Groups) |
-| Multi-character mapping | [Multi-character apply](Pose-Browser-Multi-Character-Apply) |
-| Temporary clipboard | [Pose stash](Pose-Browser-Stash) |
-| Workspace items | [Pose items](Pose-Browser-Items) |
-| ZIP packs | [Import/export ZIP](Pose-Browser-Import-Export-ZIP) |
-| Thumbnail capture | [Thumbnails](Pose-Browser-Thumbnails) |
-| Options & files | [Options & data](Pose-Browser-Options-and-Data) |
-
 ## HS2-only extras
 
 - **HS2Heelz** tag rules and Heelz Control window — [Plugin compatibility](Plugin-Compatibility)
@@ -69,4 +70,6 @@ Assign in Configuration Manager → **Pose Browser · Keyboard shortcuts**. See 
 4. Click a thumbnail to **apply** the pose
 5. Use **Save Pose** to capture current scene pose
 
-→ [Troubleshooting](Troubleshooting) (Pose Browser section)
+---
+
+**Navigation:** [← Notebook](Notebook) · **Pose Browser** · [Next: Folders & library →](Pose-Browser-Folders-and-Library)

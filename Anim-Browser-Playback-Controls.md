@@ -27,4 +27,6 @@ Hotkey: **HotkeyToggleUndockedControls** (Configuration Manager).
 
 **Group controls by proximity** (Options): merge control boxes only for characters within a small world-space radius.
 
-→ [Characters & options](Anim-Browser-Characters-and-Options) · [Keyboard shortcuts](Keyboard-Shortcuts)
+---
+
+**Navigation:** [← Applying animations](Anim-Browser-Applying-Animations) · [Anim Browser](Anim-Browser) · [Next: Grouping →](Anim-Browser-Grouping)

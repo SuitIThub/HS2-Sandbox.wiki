@@ -4,6 +4,14 @@
 
 **Separate sliders** for overall size, length, and girth on the selected character's Son (member). Controls appear under **Manipulate → Chara → State** and in a dedicated sidebar window.
 
+## Table of contents
+
+1. [Opening](#opening)
+2. [Features](#features)
+3. [Studio Better Penetration (optional)](#studio-better-penetration-optional)
+4. [Typical workflow](#typical-workflow)
+5. [Troubleshooting](#troubleshooting)
+
 ## Opening
 
 1. Install Son Scale + `sonscale-icon.png`
@@ -47,4 +55,6 @@ Details: [Plugin compatibility](Plugin-Compatibility)
 | Nothing happens | No character selected; Son scale disabled |
 | BP integration silent | BP missing or API changed — check log for `Son scale:` |
 
-→ [Troubleshooting](Troubleshooting)
+---
+
+**Navigation:** [← SearchBarManager](SearchBarManager) · **Son Scale** · [Next: Workspace Tree Lock →](Workspace-Tree-Lock)

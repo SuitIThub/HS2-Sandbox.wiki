@@ -24,4 +24,6 @@
 
 On HS2, hover animation cards in grid view for optional **3D hover preview**. Not available on KKS/KK.
 
-→ [Browsing & search](Anim-Browser-Browsing-and-Search) · [Applying animations](Anim-Browser-Applying-Animations)
+---
+
+**Navigation:** [← Anim Browser](Anim-Browser) · [Anim Browser](Anim-Browser) · [Next: Browsing & search →](Anim-Browser-Browsing-and-Search)

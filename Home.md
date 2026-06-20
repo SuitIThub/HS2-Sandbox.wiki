@@ -25,6 +25,8 @@ HS2-Sandbox bundles Studio workflow tools: pose and animation libraries, automat
 
 ## Module overview
 
+Each plugin module has a **start page with a table of contents**. Detail pages end with **Navigation** links (`← Previous · Module home · Next →`) so you can read each guide cover to cover.
+
 ### HS2 only
 
 | Module | Description | Manual |

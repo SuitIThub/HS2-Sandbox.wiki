@@ -4,6 +4,14 @@
 
 A simple **in-game notepad** for shot lists, ideas, and reminders — opened from the sidebar. Notes auto-save to disk.
 
+## Table of contents
+
+1. [Opening](#opening)
+2. [Features](#features)
+3. [Persistence](#persistence)
+4. [Typical workflow](#typical-workflow)
+5. [Troubleshooting](#troubleshooting)
+
 ## Opening
 
 1. Install Notebook + `notes-icon.png`
@@ -36,4 +44,6 @@ Keep the window open while working in Studio. Edits save automatically; no manua
 | Notes not saved | Check file permissions on config folder |
 | Lost after crash | Last debounced save may be up to ~0.5s old |
 
-→ [Configuration & data files](Configuration-and-Data-Files)
+---
+
+**Navigation:** [← Workspace Tree Lock](Workspace-Tree-Lock) · **Notebook** · [Next: Pose Browser →](Pose-Browser)
