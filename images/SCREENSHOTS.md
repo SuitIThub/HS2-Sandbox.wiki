@@ -1,13 +1,21 @@
 # Wiki screenshot & GIF assets
 
-Place image files in this folder (synced to the GitHub Wiki repo with `scripts/sync-github-wiki.ps1`).
+Place image files in the module subfolders below (synced with the full `wiki/` tree via `scripts/sync-github-wiki.ps1`).
+
+```
+wiki/images/
+  pose-browser/    ← pb-*.png, pb-*.gif
+  anim-browser/    ← ab-*.png, ab-*.gif
+```
+
+Wiki pages reference them as `images/pose-browser/…` or `images/anim-browser/…` (paths relative to the wiki repo root).
 
 ## Naming
 
-| Prefix | Module |
-|--------|--------|
-| `pb-` | Pose Browser |
-| `ab-` | Anim Browser |
+| Prefix | Module | Folder |
+|--------|--------|--------|
+| `pb-` | Pose Browser | `images/pose-browser/` |
+| `ab-` | Anim Browser | `images/anim-browser/` |
 
 Use lowercase, hyphens, and a short topic slug: `pb-03-tag-filter.png`, `ab-07-group-selected.gif`.
 
@@ -36,45 +44,46 @@ Each placeholder uses:
 > **Screenshot** (`pb-XX-slug.png`): What to show…
 ```
 
-Until the file exists, GitHub Wiki shows a broken image icon — replace by uploading/committing the file to the wiki repo under `images/…`.
+Until the file exists, GitHub Wiki shows a broken image icon — add the file under the matching folder and re-sync.
 
 ## Checklist (Pose Browser)
 
-| File | Page |
-|------|------|
-| `pb-01-toolbar-icon.png` | Overview |
-| `pb-02-full-layout.png` | Overview |
-| `pb-03-list-mini.png` | Overview |
-| `pb-04-folder-tree.png` | Folders |
-| `pb-05-move-copy-footer.png` | Folders |
-| `pb-06-tag-filter.png` | Search & filters |
-| `pb-07-grid-selection.png` | Grid |
-| `pb-08-apply-pose.gif` | Grid |
-| `pb-09-pose-group.png` | Groups |
-| `pb-10-chars-pane.png` | Multi-character |
-| `pb-11-multi-apply.gif` | Multi-character |
-| `pb-12-stash-float.png` | Stash |
-| `pb-13-items-pane.png` | Items |
-| `pb-14-import-preview.png` | Import ZIP |
-| `pb-15-thumbnail-overlay.png` | Thumbnails |
-| `pb-16-group-thumbnails.gif` | Thumbnails |
-| `pb-17-options-pane.png` | Options |
+| File | Wiki page |
+|------|-----------|
+| `pb-01-toolbar-icon.png` | [pose-browser/Home](pose-browser/Home) |
+| `pb-02-full-layout.png` | [pose-browser/Home](pose-browser/Home) |
+| `pb-03-list.png` | [pose-browser/Home](pose-browser/Home) — List layout |
+| `pb-03-mini.png` | [pose-browser/Home](pose-browser/Home) — Mini layout |
+| `pb-04-folder-tree.png` | [pose-browser/Folders-and-Library](pose-browser/Folders-and-Library) |
+| `pb-05-move-copy-footer.png` | [pose-browser/Folders-and-Library](pose-browser/Folders-and-Library) |
+| `pb-06-tag-filter.png` | [pose-browser/Search-Filters-and-Sort](pose-browser/Search-Filters-and-Sort) |
+| `pb-07-grid-selection.png` | [pose-browser/Grid-and-Selection](pose-browser/Grid-and-Selection) |
+| `pb-08-apply-pose.gif` | [pose-browser/Grid-and-Selection](pose-browser/Grid-and-Selection) |
+| `pb-09-pose-group.png` | [pose-browser/Groups](pose-browser/Groups) |
+| `pb-10-chars-pane.png` | [pose-browser/Multi-Character-Apply](pose-browser/Multi-Character-Apply) |
+| `pb-11-multi-apply.gif` | [pose-browser/Multi-Character-Apply](pose-browser/Multi-Character-Apply) |
+| `pb-12-stash-float.png` | [pose-browser/Stash](pose-browser/Stash) |
+| `pb-13-items-pane.png` | [pose-browser/Items](pose-browser/Items) |
+| `pb-14-import-preview.png` | [pose-browser/Import-Export-ZIP](pose-browser/Import-Export-ZIP) |
+| `pb-15-thumbnail-overlay.png` | [pose-browser/Thumbnails](pose-browser/Thumbnails) |
+| `pb-16-group-thumbnails.gif` | [pose-browser/Thumbnails](pose-browser/Thumbnails) |
+| `pb-17-options-pane.png` | [pose-browser/Options-and-Data](pose-browser/Options-and-Data) |
 
 ## Checklist (Anim Browser)
 
-| File | Page |
-|------|------|
-| `ab-01-toolbar-icon.png` | Overview |
-| `ab-02-full-layout.png` | Overview |
-| `ab-03-hover-preview.gif` | Overview (HS2) |
-| `ab-04-first-apply.gif` | Getting started |
-| `ab-05-grid-vs-list.png` | Browsing |
-| `ab-06-search-highlight.png` | Browsing |
-| `ab-07-grouped-card.png` | Applying |
-| `ab-08-apply-animation.gif` | Applying |
-| `ab-09-controls-docked.png` | Playback |
-| `ab-10-controls-float.gif` | Playback |
-| `ab-11-group-selected.gif` | Grouping |
-| `ab-12-tree-merge.png` | Merging |
-| `ab-13-review-panel.png` | Review |
-| `ab-14-characters-pane.png` | Characters & options |
+| File | Wiki page |
+|------|-----------|
+| `ab-01-toolbar-icon.png` | [anim-browser/Home](anim-browser/Home) |
+| `ab-02-full-layout.png` | [anim-browser/Home](anim-browser/Home) |
+| `ab-03-hover-preview.gif` | [anim-browser/Home](anim-browser/Home) (HS2) |
+| `ab-04-first-apply.gif` | [anim-browser/Getting-Started](anim-browser/Getting-Started) |
+| `ab-05-grid-vs-list.png` | [anim-browser/Browsing-and-Search](anim-browser/Browsing-and-Search) |
+| `ab-06-search-highlight.png` | [anim-browser/Browsing-and-Search](anim-browser/Browsing-and-Search) |
+| `ab-07-grouped-card.png` | [anim-browser/Applying-Animations](anim-browser/Applying-Animations) |
+| `ab-08-apply-animation.gif` | [anim-browser/Applying-Animations](anim-browser/Applying-Animations) |
+| `ab-09-controls-docked.png` | [anim-browser/Playback-Controls](anim-browser/Playback-Controls) |
+| `ab-10-controls-float.gif` | [anim-browser/Playback-Controls](anim-browser/Playback-Controls) |
+| `ab-11-group-selected.gif` | [anim-browser/Grouping](anim-browser/Grouping) |
+| `ab-12-tree-merge.png` | [anim-browser/Merging-Categories](anim-browser/Merging-Categories) |
+| `ab-13-review-panel.png` | [anim-browser/Review-Panel](anim-browser/Review-Panel) |
+| `ab-14-characters-pane.png` | [anim-browser/Characters-and-Options](anim-browser/Characters-and-Options) |

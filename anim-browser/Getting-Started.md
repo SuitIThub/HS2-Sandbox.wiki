@@ -1,0 +1,33 @@
+﻿# Anim Browser — getting started
+
+![Select character and apply animation from the grid](images/anim-browser/ab-04-first-apply.gif)
+
+> **GIF** (`ab-04-first-apply.gif`, ~5 s, loop): Studio workspace with one character selected → open Anim Browser → click sub-category → click animation → character plays animation. Show top-bar character summary updating if visible.
+
+## Basic workflow
+
+1. In Studio workspace, **select the character(s)** to animate
+2. Open Anim Browser from the **anim icon** (left toolbar)
+3. Click a **sub-category** on the left
+4. **Click an animation** — applied to all selected characters
+
+## If nothing happens
+
+- No character selected in Studio
+- Selected object is prop/accessory (ignored)
+- Check character summary in top bar
+
+## First-time tips
+
+- Groups start **collapsed** — expand with **►**
+- Press **↻** after installing animation mods
+- Use **Grid** for previews, **List** for fast name scanning
+- Open **Help** for in-game quick reference + HS2Wiki links
+
+## HS2 preview
+
+On HS2, hover animation cards in grid view for optional **3D hover preview**. Not available on KKS/KK.
+
+---
+
+**Navigation:** [← Overview](anim-browser/Home) · **Getting started** · [Next: Browsing & search →](anim-browser/Browsing-and-Search)
