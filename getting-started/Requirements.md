@@ -33,7 +33,8 @@ Most Better Repacks already include these APIs. Sandbox plugins should load **af
 | **CopyScript** | Running **CopyScript HTTP server** on your PC (host/port configurable in the window) |
 | **Timeline** | None required; many commands for **VNGE**, FashionLine, screenshot plugins, etc. need **modified plugin builds** (not shipped in this repo) |
 | **Son Scale** | Optional: **Studio Better Penetration** for cleaner length integration |
-| **Pose Browser (HS2)** | Optional: **HS2Heelz**, **HS2PE/Pose Tools** (PE compat), **HS2Wiki** (F3 help) |
+| **Pose Browser (all games)** | Optional: **HS2PE** (HS2) or **KKPE** (KK, KKS) for PE compat — Advanced Mode breast/butt data in poses |
+| **Pose Browser (HS2)** | Optional: **HS2Heelz**, **HS2Wiki** (F3 help) |
 | **Anim Browser (HS2)** | Optional: **HS2Wiki**; **hover preview** is HS2-only (embedded rig) |
 | **All window modules** | Optional: **Configuration Manager** for BepInEx keyboard shortcuts |
 

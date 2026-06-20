@@ -42,16 +42,21 @@ With BP: length/overall via `m_baseDanLength`; girth once on dan root for unifor
 
 Configure comma-separated tags in Options → **Heelz OFF tags** / **Heelz ON tags**.
 
-## HS2PE / Pose Tools (PE compat)
+## HS2PE / KKPE (PE compat)
 
 | | |
 |---|---|
-| **Used by** | Pose Browser (HS2, KKS, KK) |
+| **Used by** | Pose Browser (**HS2**, **KKS**, **KK**) |
 | **Service** | `PePoseCompatService` |
 | **Feature** | Embed Advanced Mode breast/butt gravity & force in pose files (ExtendedSave block) |
-| **UI** | Options → Plugin compatibility → toggle when PE detected |
+| **UI** | Options → Plugin compatibility → toggle when the game’s PE plugin is detected |
 
-Display name adapts to detected plugin (`HS2PE`, `KKPE`, etc.).
+| Game | Plugin | BepInEx GUID |
+|------|--------|--------------|
+| **HS2** | **HS2PE** | `com.joan6694.illusionplugins.poseeditor` |
+| **KK**, **KKS** | **KKPE** | `com.joan6694.kkplugins.kkpe` |
+
+Options and Configuration Manager labels use **HS2PE** or **KKPE** depending on the build. No compile-time dependency — the block is written only when the matching plugin is installed and the toggle is on.
 
 ## XUnity Auto Translator
 

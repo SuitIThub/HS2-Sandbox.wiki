@@ -14,7 +14,7 @@
 | **Adjust for body height** | Scale saved Y offsets; needs relative positions on |
 | **Keyboard shortcuts** | Read-only list — assign in Configuration Manager |
 | **Select all filtered / Deselect all** | Bulk selection in current filtered list |
-| **Plugin compatibility** | HS2Heelz, PE embed toggle (when detected) |
+| **Plugin compatibility** | **HS2Heelz** (HS2 only); **HS2PE** / **KKPE** embed toggle when the game’s PE plugin is detected |
 
 ## Data files
 

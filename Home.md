@@ -54,7 +54,7 @@ Wiki sources are grouped by folder: `getting-started/`, `hs2/`, `pose-browser/`,
 - [Building from source](Building-from-Source)
 - [Configuration & data files](Configuration-and-Data-Files)
 - [Keyboard shortcuts](Keyboard-Shortcuts)
-- [Plugin compatibility](Plugin-Compatibility) (HS2Wiki, Better Penetration, HS2Heelz, …)
+- [Plugin compatibility](Plugin-Compatibility) (HS2Wiki, Better Penetration, HS2Heelz, HS2PE/KKPE, …)
 - [Pose ZIP format](Pose-ZIP-Format) (for modders)
 - [Timeline commands (reference)](Timeline-Commands-Reference)
 - [Troubleshooting](Troubleshooting)

@@ -61,7 +61,7 @@
 
 - **Shared code:** `src/PoseBrowser/` — compile-time defines `HS2`, `KKS`, `KK`
 - **HS2 only:** HS2Heelz integration (`HeelzControlService`)
-- **PE compat:** HS2PE / Pose Tools — Advanced Mode data in poses (all three games when plugin detected)
+- **PE compat (all games):** **HS2PE** on HS2; **KKPE** on KK and KKS — Advanced Mode breast/butt data embedded in poses when the matching plugin is installed
 
 ### Anim Browser
 

@@ -69,10 +69,13 @@ Window is resizable (bottom-right grip). **Full** layout docks side panels to th
 
 > **Mini** layout: compact window with **Folder** / **Pose** arrow navigation, character strip, and **Reapply** button.
 
+## Plugin compatibility (all games)
+
+- **HS2PE** (HS2) / **KKPE** (KK, KKS) — embed breast/butt Advanced Mode gravity & force in pose files when the matching plugin is installed — [Plugin compatibility](Plugin-Compatibility)
+
 ## HS2-only extras
 
 - **HS2Heelz** tag rules and Heelz Control window — [Plugin compatibility](Plugin-Compatibility)
-- **PE compat** — embed breast/butt Advanced Mode in pose files
 
 ## Keyboard shortcuts
 
