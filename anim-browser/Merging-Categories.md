@@ -8,7 +8,7 @@ Select tree nodes (**Ctrl+click** for multiple) → tree action bar.
 
 > **Screenshot** (`ab-12-tree-merge.png`): Left tree with **Ctrl+click** multi-selection (two sub-categories or two groups). Tree action bar visible — **Merge categories…** or **Merge groups…** enabled (or disabled with hover tooltip explaining why).
 
-Every merge opens the [Review panel](anim-browser/Review-Panel) before saving.
+Every merge opens the [Review panel](Review-Panel) before saving.
 
 ## Merge categories (same group)
 
@@ -50,4 +50,4 @@ Same-source-group selection routes to category merge instead of bucket alias.
 
 ---
 
-**Navigation:** [← Grouping](anim-browser/Grouping) · [Anim Browser](anim-browser/Home) · [Next: Review panel →](anim-browser/Review-Panel)
+**Navigation:** [← Grouping](Grouping) · [Anim Browser](Anim-Browser) · [Next: Review panel →](Review-Panel)

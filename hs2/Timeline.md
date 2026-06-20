@@ -51,7 +51,7 @@ Default folder hint for file dialogs: `UserData/Timeline/`
 | **Video** | `video_record` |
 | **Fashion** | `get_fashion`, outfit commands |
 
-Full list: [Timeline commands reference](hs2/Timeline-Commands-Reference)
+Full list: [Timeline commands reference](Timeline-Commands-Reference)
 
 ## External plugin commands
 
@@ -78,4 +78,4 @@ Timeline implements `IOverlayDrawable` — optional crosshair overlay for mouse-
 
 ---
 
-**Navigation:** [← CopyScript](hs2/CopyScript) · **Timeline** · [Next: Timeline commands →](hs2/Timeline-Commands-Reference)
+**Navigation:** [← CopyScript](CopyScript) · **Timeline** · [Next: Timeline commands →](Timeline-Commands-Reference)

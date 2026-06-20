@@ -21,14 +21,14 @@ Open from the **anim icon** on the Studio left toolbar.
 Read this guide in order, or jump to a topic:
 
 1. [Overview](#what-it-does) (this page)
-2. [Getting started](anim-browser/Getting-Started)
-3. [Browsing & search](anim-browser/Browsing-and-Search)
-4. [Applying animations](anim-browser/Applying-Animations)
-5. [Playback controls](anim-browser/Playback-Controls)
-6. [Grouping animations](anim-browser/Grouping)
-7. [Merging categories & groups](anim-browser/Merging-Categories)
-8. [Review panel](anim-browser/Review-Panel)
-9. [Characters & options](anim-browser/Characters-and-Options)
+2. [Getting started](Getting-Started)
+3. [Browsing & search](Browsing-and-Search)
+4. [Applying animations](Applying-Animations)
+5. [Playback controls](Playback-Controls)
+6. [Grouping animations](Grouping)
+7. [Merging categories & groups](Merging-Categories)
+8. [Review panel](Review-Panel)
+9. [Characters & options](Characters-and-Options)
 
 ## What it does
 
@@ -71,7 +71,7 @@ On HS2 only, hovering animation cards can show a **3D preview** via `AnimPreview
 - **HotkeyToggleUndockedControls** — floating controls (assign in Configuration Manager)
 - **Escape** — deselect in grouping UI
 
-See [Keyboard shortcuts](reference/Keyboard-Shortcuts).
+See [Keyboard shortcuts](Keyboard-Shortcuts).
 
 ## Quick start
 
@@ -82,4 +82,4 @@ See [Keyboard shortcuts](reference/Keyboard-Shortcuts).
 
 ---
 
-**Navigation:** [← Pose Browser — Options & data](pose-browser/Options-and-Data) · **Anim Browser** · [Next: Getting started →](anim-browser/Getting-Started)
+**Navigation:** [← Pose Browser — Options & data](Options-and-Data) · **Anim Browser** · [Next: Getting started →](Getting-Started)

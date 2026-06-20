@@ -31,4 +31,4 @@ When joining male + female sub-categories that can pair, review may show cards a
 
 ---
 
-**Navigation:** [← Merging categories](anim-browser/Merging-Categories) · [Anim Browser](anim-browser/Home) · [Next: Characters & options →](anim-browser/Characters-and-Options)
+**Navigation:** [← Merging categories](Merging-Categories) · [Anim Browser](Anim-Browser) · [Next: Characters & options →](Characters-and-Options)

@@ -29,7 +29,7 @@ With **group entity** selected (header):
 2. Overlay frames whole scene
 3. Each member captured in order; other characters in **simple color**
 
-Requirements: same as [Pose groups](pose-browser/Groups) multi-apply (character count, gender pairing). Not during import preview.
+Requirements: same as [Pose groups](Groups) multi-apply (character count, gender pairing). Not during import preview.
 
 ## Auto-capture delay
 
@@ -41,4 +41,4 @@ Configure in **Options** or BepInEx → Pose Browser → **Auto capture delay**.
 
 ---
 
-**Navigation:** [← Import/export ZIP](pose-browser/Import-Export-ZIP) · [Pose Browser](pose-browser/Home) · [Next: Options & data →](pose-browser/Options-and-Data)
+**Navigation:** [← Import/export ZIP](Import-Export-ZIP) · [Pose Browser](Pose-Browser) · [Next: Options & data →](Options-and-Data)

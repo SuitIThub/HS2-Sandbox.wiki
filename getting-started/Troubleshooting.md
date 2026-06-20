@@ -4,7 +4,7 @@
 
 | Symptom | Likely cause | Fix |
 |---------|--------------|-----|
-| Duplicate windows / double actions | All-in-one **and** split module for same feature | Remove duplicate DLL — see [All-in-one vs split](getting-started/All-in-One-vs-Split-Modules) |
+| Duplicate windows / double actions | All-in-one **and** split module for same feature | Remove duplicate DLL — see [All-in-one vs split](All-in-One-vs-Split-Modules) |
 | No sidebar icon | Missing PNG next to DLL | Copy `*-icon.png` beside the plugin DLL |
 | Plugin not in log at all | Wrong game DLL or BepInEx not installed | Check `BepInEx/LogOutput.log`; verify BepInEx 5 |
 | Build restore fails | Missing `nuget.config` or IllusionLibs access | Restore from repo root; check NuGet feeds |
@@ -59,12 +59,12 @@
 | Empty grid | Check folder mode (All poses / folder / Favorites); refresh ↻; relax filters |
 | Pose won't apply | Select characters in Studio; click thumbnail |
 | Multi-apply wrong pairing | Set Male/Female tags; configure **Chars** lists |
-| ZIP import fails | Pack must use **stored** (uncompressed) ZIP — see [Pose ZIP format](reference/Pose-ZIP-Format) |
+| ZIP import fails | Pack must use **stored** (uncompressed) ZIP — see [Pose ZIP format](Pose-ZIP-Format) |
 | Tags lost | Back up `pose_tags.tsv`; don't edit TSV while game runs |
 | Wiki pages missing | Install HS2Wiki; restart Studio |
 | Stash closes with browser | Use **Float** or undocked stash hotkey for persistent window |
 
-Full Pose Browser guide: [Pose Browser](pose-browser/Home)
+Full Pose Browser guide: [Pose Browser](Pose-Browser)
 
 ## Anim Browser
 
@@ -76,7 +76,7 @@ Full Pose Browser guide: [Pose Browser](pose-browser/Home)
 | Controls vanish when window closed | Use floating controls or hotkey |
 | Preview missing (KKS/KK) | Hover preview is **HS2 only** |
 
-Full Anim Browser guide: [Anim Browser](anim-browser/Home)
+Full Anim Browser guide: [Anim Browser](Anim-Browser)
 
 ## Log file
 
@@ -88,4 +88,4 @@ Always check:
 
 Search for your plugin GUID or module name (e.g. `com.hs2.sandbox.posebrowser`).
 
-→ [Installation](getting-started/Installation) · [Requirements](getting-started/Requirements)
+→ [Installation](Installation) · [Requirements](Requirements)

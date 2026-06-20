@@ -52,4 +52,4 @@ After **Move…** or **Copy…**:
 
 ---
 
-**Navigation:** [← Overview](pose-browser/Home) · **Folders & library** · [Next: Search, filters & sort →](pose-browser/Search-Filters-and-Sort)
+**Navigation:** [← Overview](Pose-Browser) · **Folders & library** · [Next: Search, filters & sort →](Search-Filters-and-Sort)

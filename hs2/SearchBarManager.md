@@ -41,4 +41,4 @@ Install when you want search bars without the full all-in-one package, or alongs
 
 ---
 
-**Navigation:** [← Timeline commands](hs2/Timeline-Commands-Reference) · **SearchBarManager** · [Next: Son Scale →](hs2/Son-Scale)
+**Navigation:** [← Timeline commands](Timeline-Commands-Reference) · **SearchBarManager** · [Next: Son Scale →](Son-Scale)

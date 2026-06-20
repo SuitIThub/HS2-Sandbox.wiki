@@ -44,4 +44,4 @@ No user config beyond standard BepInEx plugin entry. Middle-click is not rebinda
 
 ---
 
-**Navigation:** [← Son Scale](hs2/Son-Scale) · **Workspace Tree Lock** · [Next: Notebook →](hs2/Notebook)
+**Navigation:** [← Son Scale](Son-Scale) · **Workspace Tree Lock** · [Next: Notebook →](Notebook)

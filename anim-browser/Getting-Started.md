@@ -30,4 +30,4 @@ On HS2, hover animation cards in grid view for optional **3D hover preview**. No
 
 ---
 
-**Navigation:** [← Overview](anim-browser/Home) · **Getting started** · [Next: Browsing & search →](anim-browser/Browsing-and-Search)
+**Navigation:** [← Overview](Anim-Browser) · **Getting started** · [Next: Browsing & search →](Browsing-and-Search)

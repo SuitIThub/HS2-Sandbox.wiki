@@ -41,4 +41,4 @@ Main window can minimize to draggable **AB** chip. Geometry saved per view mode.
 
 ---
 
-**Navigation:** [← Review panel](anim-browser/Review-Panel) · [Anim Browser](anim-browser/Home) · [Next: Home →](Home)
+**Navigation:** [← Review panel](Review-Panel) · [Anim Browser](Anim-Browser) · [Next: Home →](Home)

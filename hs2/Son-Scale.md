@@ -39,7 +39,7 @@ Soft dependency on **Studio Better Penetration** (`com.animal42069.studiobetterp
 
 Harmony ID: `com.hs2.sandbox.sonscale.betterpenetration`
 
-Details: [Plugin compatibility](reference/Plugin-Compatibility)
+Details: [Plugin compatibility](Plugin-Compatibility)
 
 ## Typical workflow
 
@@ -57,4 +57,4 @@ Details: [Plugin compatibility](reference/Plugin-Compatibility)
 
 ---
 
-**Navigation:** [← SearchBarManager](hs2/SearchBarManager) · **Son Scale** · [Next: Workspace Tree Lock →](hs2/Workspace-Tree-Lock)
+**Navigation:** [← SearchBarManager](SearchBarManager) · **Son Scale** · [Next: Workspace Tree Lock →](Workspace-Tree-Lock)

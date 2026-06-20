@@ -65,10 +65,10 @@ Display name adapts to detected plugin (`HS2PE`, `KKPE`, etc.).
 
 Many Timeline commands call into **other plugins** (VNGE, FashionLine, screenshot tools, etc.). Those commands expect **modified builds** with extra hooks — not shipped in this repository.
 
-See [Timeline](hs2/Timeline) and [Timeline commands](hs2/Timeline-Commands-Reference).
+See [Timeline](Timeline) and [Timeline commands](Timeline-Commands-Reference).
 
 ## CopyScript server
 
 CopyScript module requires a **local HTTP CopyScript API** — not a BepInEx plugin in the game folder, but a separate service on your PC.
 
-→ [CopyScript](hs2/CopyScript) · [Installation](getting-started/Installation)
+→ [CopyScript](CopyScript) · [Installation](Installation)

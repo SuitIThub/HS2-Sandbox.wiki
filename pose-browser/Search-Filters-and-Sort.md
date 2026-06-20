@@ -44,4 +44,4 @@ Filters and sort combine: search/tags narrow the list; sort orders filtered resu
 
 ---
 
-**Navigation:** [← Folders & library](pose-browser/Folders-and-Library) · [Pose Browser](pose-browser/Home) · [Next: Grid & selection →](pose-browser/Grid-and-Selection)
+**Navigation:** [← Folders & library](Folders-and-Library) · [Pose Browser](Pose-Browser) · [Next: Grid & selection →](Grid-and-Selection)

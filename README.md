@@ -2,7 +2,7 @@
 
 This folder contains the **source pages** for the [HS2-Sandbox GitHub Wiki](https://github.com/SuitIThub/HS2-Sandbox/wiki).
 
-GitHub uses `Home.md` as the wiki front page and `_Sidebar.md` for the navigation sidebar. Nested folders become nested wiki pages (e.g. `pose-browser/Home`).
+GitHub uses `Home.md` as the wiki front page and `_Sidebar.md` for the navigation sidebar. **Folders are for organization only** — GitHub indexes each page by its **filename without `.md`**, not by folder path.
 
 ## Folder layout
 
@@ -13,8 +13,8 @@ wiki/
   README.md               # This file (maintainers only)
   getting-started/        # Install, requirements, troubleshooting
   hs2/                    # HS2-only modules (CopyScript, Timeline, …)
-  pose-browser/           # Pose Browser guide (+ Home.md overview)
-  anim-browser/           # Anim Browser guide (+ Home.md overview)
+  pose-browser/           # Pose Browser guide (module home: Pose-Browser.md)
+  anim-browser/           # Anim Browser guide (module home: Anim-Browser.md)
   reference/              # Config files, hotkeys, ZIP format, plugin compat
   developers/             # Architecture, build, CI
   images/
@@ -69,16 +69,20 @@ HS2Wiki in-game pages are registered separately via `PoseBrowserWikiRegistration
 
 ## Page naming & links
 
-GitHub Wiki page paths come from the file path without `.md`:
+**Important:** GitHub Wiki links use the **page basename only**. Paths like `(pose-browser/Home)` or `(hs2/Timeline)` return **404**. Always link by filename:
 
-| File | Wiki link |
-|------|-----------|
-| `Home.md` | `[Home](Home)` |
-| `pose-browser/Home.md` | `[Pose Browser](pose-browser/Home)` |
-| `pose-browser/Groups.md` | `[Pose groups](pose-browser/Groups)` |
-| `hs2/Timeline.md` | `[Timeline](hs2/Timeline)` |
+| File | Wiki URL | Markdown link |
+|------|----------|---------------|
+| `Home.md` | `/wiki/Home` | `[Home](Home)` |
+| `pose-browser/Pose-Browser.md` | `/wiki/Pose-Browser` | `[Pose Browser](Pose-Browser)` |
+| `pose-browser/Groups.md` | `/wiki/Groups` | `[Pose groups](Groups)` |
+| `hs2/Timeline.md` | `/wiki/Timeline` | `[Timeline](Timeline)` |
 
-Use forward slashes in links. Image paths stay relative to the wiki root: `images/pose-browser/pb-01-toolbar-icon.png`.
+Do **not** name subfolder overview pages `Home.md` — that collides with the wiki front page. Use `Pose-Browser.md`, `Anim-Browser.md`, etc.
+
+After reorganizing folders or renaming pages, run `.\scripts\fix-wiki-links.ps1` to rewrite internal links, then sync.
+
+Image paths stay relative to the wiki root: `images/pose-browser/pb-01-toolbar-icon.png`.
 
 ## Adding screenshots
 

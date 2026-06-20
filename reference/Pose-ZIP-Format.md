@@ -140,4 +140,4 @@ Older manifests (`HS2Sandbox.PosePack`, blobs under `files/0000`, …) still imp
 | `src/PoseBrowser/PosePackExchange.cs` | Export/import, metadata |
 | `src/PoseBrowser/MinimalStoredZip.cs` | Stored-only ZIP I/O |
 
-→ [Import/export ZIP](pose-browser/Import-Export-ZIP) · [Pose Browser](pose-browser/Home)
+→ [Import/export ZIP](Import-Export-ZIP) · [Pose Browser](Pose-Browser)

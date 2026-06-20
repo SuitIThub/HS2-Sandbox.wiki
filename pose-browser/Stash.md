@@ -39,4 +39,4 @@ Floating window: move (title bar), resize (◢). Geometry in **`pose_browser_opt
 
 ---
 
-**Navigation:** [← Multi-character apply](pose-browser/Multi-Character-Apply) · [Pose Browser](pose-browser/Home) · [Next: Pose items →](pose-browser/Items)
+**Navigation:** [← Multi-character apply](Multi-Character-Apply) · [Pose Browser](Pose-Browser) · [Next: Pose items →](Items)

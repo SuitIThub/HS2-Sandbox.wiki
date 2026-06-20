@@ -45,4 +45,4 @@ Most Better Repacks already include these APIs. Sandbox plugins should load **af
 
 ## Next step
 
-→ [Installation](getting-started/Installation)
+→ [Installation](Installation)

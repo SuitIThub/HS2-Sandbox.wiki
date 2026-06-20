@@ -50,7 +50,7 @@ Pose Browser and Anim Browser register help pages under **HS2 Sandbox → …** 
 
 ## Timeline
 
-Timeline does **not** define global module hotkeys. It can **simulate** key combos via timeline commands (`simulate_key`). See [Timeline commands](hs2/Timeline-Commands-Reference).
+Timeline does **not** define global module hotkeys. It can **simulate** key combos via timeline commands (`simulate_key`). See [Timeline commands](Timeline-Commands-Reference).
 
 ## Other modules
 
@@ -58,4 +58,4 @@ CopyScript, Notebook, Son Scale, SearchBarManager, and Workspace Tree Lock have 
 
 Workspace Tree Lock uses **middle mouse button** (mouse button 2) on workspace tree rows — not configurable.
 
-→ [Pose Browser](pose-browser/Home) · [Anim Browser](anim-browser/Home)
+→ [Pose Browser](Pose-Browser) · [Anim Browser](Anim-Browser)

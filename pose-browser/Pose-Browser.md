@@ -21,16 +21,16 @@ Open from the **pose icon** on the Studio left toolbar.
 Read this guide in order, or jump to a topic:
 
 1. [Overview](#what-it-does) (this page)
-2. [Folders & library](pose-browser/Folders-and-Library)
-3. [Search, filters & sort](pose-browser/Search-Filters-and-Sort)
-4. [Grid & selection](pose-browser/Grid-and-Selection)
-5. [Pose groups](pose-browser/Groups)
-6. [Multi-character apply](pose-browser/Multi-Character-Apply)
-7. [Pose stash](pose-browser/Stash)
-8. [Pose items](pose-browser/Items)
-9. [Import/export ZIP](pose-browser/Import-Export-ZIP)
-10. [Thumbnails](pose-browser/Thumbnails)
-11. [Options & data](pose-browser/Options-and-Data)
+2. [Folders & library](Folders-and-Library)
+3. [Search, filters & sort](Search-Filters-and-Sort)
+4. [Grid & selection](Grid-and-Selection)
+5. [Pose groups](Groups)
+6. [Multi-character apply](Multi-Character-Apply)
+7. [Pose stash](Stash)
+8. [Pose items](Items)
+9. [Import/export ZIP](Import-Export-ZIP)
+10. [Thumbnails](Thumbnails)
+11. [Options & data](Options-and-Data)
 
 ## What it does
 
@@ -73,12 +73,12 @@ Window is resizable (bottom-right grip). **Full** layout docks side panels to th
 
 ## HS2-only extras
 
-- **HS2Heelz** tag rules and Heelz Control window — [Plugin compatibility](reference/Plugin-Compatibility)
+- **HS2Heelz** tag rules and Heelz Control window — [Plugin compatibility](Plugin-Compatibility)
 - **PE compat** — embed breast/butt Advanced Mode in pose files
 
 ## Keyboard shortcuts
 
-Assign in Configuration Manager → **Pose Browser · Keyboard shortcuts**. See [Keyboard shortcuts](reference/Keyboard-Shortcuts).
+Assign in Configuration Manager → **Pose Browser · Keyboard shortcuts**. See [Keyboard shortcuts](Keyboard-Shortcuts).
 
 ## Quick start
 
@@ -90,4 +90,4 @@ Assign in Configuration Manager → **Pose Browser · Keyboard shortcuts**. See 
 
 ---
 
-**Navigation:** [← Notebook](hs2/Notebook) · **Pose Browser** · [Next: Folders & library →](pose-browser/Folders-and-Library)
+**Navigation:** [← Notebook](Notebook) · **Pose Browser** · [Next: Folders & library →](Folders-and-Library)

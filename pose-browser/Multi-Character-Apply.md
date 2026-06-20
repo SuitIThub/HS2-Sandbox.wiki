@@ -21,7 +21,7 @@ Apply **different poses to different characters** in one step (pairs, groups, ba
 
 Requires at least one character selected in Studio.
 
-When group has saved relative positions and **Apply relative positions** is on, apply restores layout after poses (see [Pose groups](pose-browser/Groups)).
+When group has saved relative positions and **Apply relative positions** is on, apply restores layout after poses (see [Pose groups](Groups)).
 
 ## Chars window
 
@@ -57,4 +57,4 @@ Poses processed in **grid display order**. Each character gets **at most one pos
 
 ---
 
-**Navigation:** [← Pose groups](pose-browser/Groups) · [Pose Browser](pose-browser/Home) · [Next: Pose stash →](pose-browser/Stash)
+**Navigation:** [← Pose groups](Groups) · [Pose Browser](Pose-Browser) · [Next: Pose stash →](Stash)

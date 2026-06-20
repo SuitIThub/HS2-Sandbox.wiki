@@ -10,7 +10,7 @@ Pose Browser reads/writes **`.zip`** packs with `manifest.json`, `metadata.json`
 
 > **Export** packs do not need a separate screenshot unless documenting **Export…** / **Export branch…** dialogs — reuse grid selection + file save dialog if added later (`pb-14b-export-dialog.png`).
 
-Full spec: [Pose ZIP format](reference/Pose-ZIP-Format)
+Full spec: [Pose ZIP format](Pose-ZIP-Format)
 
 ## Import… (top bar)
 
@@ -46,8 +46,8 @@ Import accepts manifest **version 2–7**. Export writes **version 5+** with opt
 | Missing manifest | Invalid pack structure |
 | Path unsafe | `..` or invalid paths in metadata |
 
-See also: [Pose ZIP format](reference/Pose-ZIP-Format)
+See also: [Pose ZIP format](Pose-ZIP-Format)
 
 ---
 
-**Navigation:** [← Pose items](pose-browser/Items) · [Pose Browser](pose-browser/Home) · [Next: Thumbnails →](pose-browser/Thumbnails)
+**Navigation:** [← Pose items](Items) · [Pose Browser](Pose-Browser) · [Next: Thumbnails →](Thumbnails)

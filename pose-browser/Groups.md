@@ -52,8 +52,8 @@ Workflow: apply group → arrange characters → **Save positions…**
 - **Move… / Copy…** — ungrouped poses, or **one full group** (all members)
 - **Export…** from group bar includes group metadata (offsets, heights when saved)
 
-See also: [Thumbnails](pose-browser/Thumbnails) · [Multi-character apply](pose-browser/Multi-Character-Apply)
+See also: [Thumbnails](Thumbnails) · [Multi-character apply](Multi-Character-Apply)
 
 ---
 
-**Navigation:** [← Grid & selection](pose-browser/Grid-and-Selection) · [Pose Browser](pose-browser/Home) · [Next: Multi-character apply →](pose-browser/Multi-Character-Apply)
+**Navigation:** [← Grid & selection](Grid-and-Selection) · [Pose Browser](Pose-Browser) · [Next: Multi-character apply →](Multi-Character-Apply)

@@ -33,7 +33,7 @@ Connects Studio to an external **CopyScript HTTP API** on your PC for file track
 - Tracked files list
 - Counter and list rules
 - Batch rename / copy workflows
-- Integration with [Timeline](hs2/Timeline) via CopyScript commands
+- Integration with [Timeline](Timeline) via CopyScript commands
 
 ## Requirements
 
@@ -50,7 +50,7 @@ Timeline can call CopyScript via commands such as:
 - `set_source_path`, `set_destination_path`, `set_name_pattern`
 - `set_rule_counter`, `set_rule_list`, `set_rule_batch`
 
-See [Timeline commands](hs2/Timeline-Commands-Reference).
+See [Timeline commands](Timeline-Commands-Reference).
 
 ## Troubleshooting
 
@@ -61,4 +61,4 @@ See [Timeline commands](hs2/Timeline-Commands-Reference).
 
 ---
 
-**Navigation:** [← Home](Home) · **CopyScript** · [Next: Timeline →](hs2/Timeline)
+**Navigation:** [← Home](Home) · **CopyScript** · [Next: Timeline →](Timeline)

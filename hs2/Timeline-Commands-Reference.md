@@ -128,4 +128,4 @@ See `.cursor/skills/create-timeline-command/` in the repository:
 
 ---
 
-**Navigation:** [← Timeline](hs2/Timeline) · **Timeline commands** · [Next: SearchBarManager →](hs2/SearchBarManager)
+**Navigation:** [← Timeline](Timeline) · **Timeline commands** · [Next: SearchBarManager →](SearchBarManager)

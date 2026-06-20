@@ -28,7 +28,7 @@ Subfolders are fine — BepInEx loads recursively.
 
 **`HS2SandboxPlugin.dll`** bundles CopyScript, Timeline, Son Scale, Notebook, Pose Browser, SearchBarManager, and Workspace Tree Lock in **one** DLL.
 
-→ See [All-in-one vs split modules](getting-started/All-in-One-vs-Split-Modules) — do **not** load it together with split DLLs for the same features.
+→ See [All-in-one vs split modules](All-in-One-vs-Split-Modules) — do **not** load it together with split DLLs for the same features.
 
 ## 3. Icons (PNG)
 
@@ -55,7 +55,7 @@ Release builds copy icons to the output folder automatically. Missing icons mean
 
 **Never** use the HS2 DLL in KKS/KK (or vice versa).
 
-Details: [Supported games & modules](getting-started/Supported-Games-and-Modules)
+Details: [Supported games & modules](Supported-Games-and-Modules)
 
 ## 5. First launch
 
@@ -73,7 +73,7 @@ Details: [Supported games & modules](getting-started/Supported-Games-and-Modules
 ## 6. Configuration (optional)
 
 - **BepInEx Configuration Manager** — UI scale, hotkeys, auto-capture delay, etc.
-- Config files under `BepInEx/config/com.hs2.sandbox/` — see [Configuration & data files](reference/Configuration-and-Data-Files)
+- Config files under `BepInEx/config/com.hs2.sandbox/` — see [Configuration & data files](Configuration-and-Data-Files)
 
 ## Checklist
 

@@ -46,4 +46,4 @@ Keep the window open while working in Studio. Edits save automatically; no manua
 
 ---
 
-**Navigation:** [← Workspace Tree Lock](hs2/Workspace-Tree-Lock) · **Notebook** · [Next: Pose Browser →](pose-browser/Home)
+**Navigation:** [← Workspace Tree Lock](Workspace-Tree-Lock) · **Notebook** · [Next: Pose Browser →](Pose-Browser)

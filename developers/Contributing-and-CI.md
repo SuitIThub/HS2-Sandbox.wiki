@@ -72,4 +72,4 @@ Include:
 - Steps to reproduce
 - Whether all-in-one or split modules are loaded
 
-→ [Building from source](developers/Building-from-Source) · [Architecture](developers/Architecture)
+→ [Building from source](Building-from-Source) · [Architecture](Architecture)

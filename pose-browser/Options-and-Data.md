@@ -46,4 +46,4 @@ Prompts for name; writes to:
 
 ---
 
-**Navigation:** [← Thumbnails](pose-browser/Thumbnails) · [Pose Browser](pose-browser/Home) · [Next: Anim Browser →](anim-browser/Home)
+**Navigation:** [← Thumbnails](Thumbnails) · [Pose Browser](Pose-Browser) · [Next: Anim Browser →](Anim-Browser)

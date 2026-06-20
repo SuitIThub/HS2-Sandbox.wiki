@@ -101,4 +101,4 @@ After copying, launch **`StudioNEOV2.exe`** or **`CharaStudio.exe`**.
 4. Entry in `.github/plugins.manifest.json`
 5. Run `python .github/scripts/sync_workflow_rerelease_inputs.py`
 
-→ [Contributing & CI](developers/Contributing-and-CI) · [Architecture](developers/Architecture)
+→ [Contributing & CI](Contributing-and-CI) · [Architecture](Architecture)

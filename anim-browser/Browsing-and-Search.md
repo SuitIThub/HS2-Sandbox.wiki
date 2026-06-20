@@ -40,4 +40,4 @@ Options → **Hide non-Studio animation lists** (default **on**) hides odd H-sce
 
 ---
 
-**Navigation:** [← Getting started](anim-browser/Getting-Started) · [Anim Browser](anim-browser/Home) · [Next: Applying animations →](anim-browser/Applying-Animations)
+**Navigation:** [← Getting started](Getting-Started) · [Anim Browser](Anim-Browser) · [Next: Applying animations →](Applying-Animations)

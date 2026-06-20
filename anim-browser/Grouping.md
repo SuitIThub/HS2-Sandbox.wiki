@@ -10,7 +10,7 @@ Bundle related animations into **one card** with role buttons (m/f, in/loop/out)
 
 1. Check **checkbox** on two or more animation cards
 2. **Group selected…** in content action bar
-3. [Review panel](anim-browser/Review-Panel) opens — confirm gender/phase roles
+3. [Review panel](Review-Panel) opens — confirm gender/phase roles
 4. **Confirm** — animations share one tile
 
 ## Ungroup
@@ -23,4 +23,4 @@ Gender (m/f) and phase (in/loop/out) guessed from names — always editable in r
 
 ---
 
-**Navigation:** [← Playback controls](anim-browser/Playback-Controls) · [Anim Browser](anim-browser/Home) · [Next: Merging categories →](anim-browser/Merging-Categories)
+**Navigation:** [← Playback controls](Playback-Controls) · [Anim Browser](Anim-Browser) · [Next: Merging categories →](Merging-Categories)

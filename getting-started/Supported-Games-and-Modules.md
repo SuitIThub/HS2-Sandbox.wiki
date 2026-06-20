@@ -77,4 +77,4 @@
 | KKS | `…/BepInEx/plugins/KKS-Sandbox/` |
 | KK | `…/BepInEx/plugins/KK-Sandbox/` |
 
-→ [Installation](getting-started/Installation) · [Building from source](developers/Building-from-Source)
+→ [Installation](Installation) · [Building from source](Building-from-Source)

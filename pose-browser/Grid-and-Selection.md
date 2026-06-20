@@ -57,4 +57,4 @@ When library poses selected (not import preview):
 
 ---
 
-**Navigation:** [← Search, filters & sort](pose-browser/Search-Filters-and-Sort) · [Pose Browser](pose-browser/Home) · [Next: Pose groups →](pose-browser/Groups)
+**Navigation:** [← Search, filters & sort](Search-Filters-and-Sort) · [Pose Browser](Pose-Browser) · [Next: Pose groups →](Groups)

@@ -52,4 +52,4 @@ Position/scale adjusted for current character object scale and body height. **Or
 
 ---
 
-**Navigation:** [← Pose stash](pose-browser/Stash) · [Pose Browser](pose-browser/Home) · [Next: Import/export ZIP →](pose-browser/Import-Export-ZIP)
+**Navigation:** [← Pose stash](Stash) · [Pose Browser](Pose-Browser) · [Next: Import/export ZIP →](Import-Export-ZIP)

@@ -64,4 +64,4 @@ SearchBarManager has **no** sidebar button. In theory you can add it alongside o
 4. Config under `BepInEx/config/com.hs2.sandbox/` stays mostly compatible.
 5. Launch Studio and check the log.
 
-→ [Installation](getting-started/Installation) · [Supported games](getting-started/Supported-Games-and-Modules)
+→ [Installation](Installation) · [Supported games](Supported-Games-and-Modules)

@@ -92,4 +92,4 @@ BepInEx Plugin (Awake/Start)
 - Hand-written JSON (`StringBuilder` + escape) or **TSV** for tabular data
 - Config under **`BepInEx/config/com.hs2.sandbox/`** (same folder name for all games)
 
-→ [Configuration & data files](reference/Configuration-and-Data-Files) · [Building from source](developers/Building-from-Source)
+→ [Configuration & data files](Configuration-and-Data-Files) · [Building from source](Building-from-Source)

@@ -58,13 +58,13 @@ Use **Configuration Manager** or edit these files while Studio is closed.
 | `UserData/Timeline/` | Default timeline folder hint |
 | `UserData/CopyScript/` | CopyScript batch path reference |
 
-## Shared BepInEx config (hs2/SearchBarManager)
+## Shared BepInEx config (SearchBarManager)
 
 Section **`Search Bars`** → **`Additional Parent Paths`**
 
 - One Unity `GameObject` path per line
 - Bound in all-in-one config or SearchBarManager plugin config
-- See [SearchBarManager](hs2/SearchBarManager)
+- See [SearchBarManager](SearchBarManager)
 
 ## Backup recommendations
 
@@ -99,4 +99,4 @@ Section **`Anim Browser`**:
 | Card width | Grid thumbnail minimum width |
 | Auto translate | XUnity Auto Translator hook |
 
-→ [Keyboard shortcuts](reference/Keyboard-Shortcuts) · [Pose ZIP format](reference/Pose-ZIP-Format)
+→ [Keyboard shortcuts](Keyboard-Shortcuts) · [Pose ZIP format](Pose-ZIP-Format)

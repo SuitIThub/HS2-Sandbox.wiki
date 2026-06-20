@@ -22,7 +22,7 @@ Some tiles bundle related animations. Role buttons on the card:
 | **in / loop / out** | Intro, loop, outro phase |
 | **1 / 2 / 3…** | Numbered variants |
 
-Grouped cards come from your [Grouping](anim-browser/Grouping) or [merge review](anim-browser/Review-Panel).
+Grouped cards come from your [Grouping](Grouping) or [merge review](Review-Panel).
 
 ## Select without applying
 
@@ -30,10 +30,10 @@ Use card **checkbox** to select for grouping without applying. Content action ba
 
 ## Multi-character & paired animations
 
-When several characters are selected, [Characters pane](anim-browser/Characters-and-Options) priority decides who gets which role (m/f) on paired animations.
+When several characters are selected, [Characters pane](Characters-and-Options) priority decides who gets which role (m/f) on paired animations.
 
 Wrong role? Use **m / f** buttons on the card or reorder Characters list.
 
 ---
 
-**Navigation:** [← Browsing & search](anim-browser/Browsing-and-Search) · [Anim Browser](anim-browser/Home) · [Next: Playback controls →](anim-browser/Playback-Controls)
+**Navigation:** [← Browsing & search](Browsing-and-Search) · [Anim Browser](Anim-Browser) · [Next: Playback controls →](Playback-Controls)

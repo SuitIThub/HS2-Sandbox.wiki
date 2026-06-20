@@ -37,4 +37,4 @@ Hotkey: **HotkeyToggleUndockedControls** (Configuration Manager).
 
 ---
 
-**Navigation:** [← Applying animations](anim-browser/Applying-Animations) · [Anim Browser](anim-browser/Home) · [Next: Grouping →](anim-browser/Grouping)
+**Navigation:** [← Applying animations](Applying-Animations) · [Anim Browser](Anim-Browser) · [Next: Grouping →](Grouping)
