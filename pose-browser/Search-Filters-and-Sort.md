@@ -2,7 +2,7 @@
 
 ![Tag filter pane with include and exclude states](images/pose-browser/pb-06-tag-filter.png)
 
-> **Screenshot** (`pb-06-tag-filter.png`): Docked **Tag filter** pane open. Show at least one tag in **+ include**, one in **− exclude**, and the top-bar label like `Tags (+1 −1)`. Optional: AND/OR toggle visible.
+> **Tag filter** pane with **+ Standing** included (green) and **− Posing** excluded (red); main grid shows poses from **All poses** matching the active filters.
 
 ## Text search
 

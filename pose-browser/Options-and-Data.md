@@ -2,7 +2,7 @@
 
 ![Options pane and plugin compatibility section](images/pose-browser/pb-17-options-pane.png)
 
-> **Screenshot** (`pb-17-options-pane.png`): **Options** docked pane — card width slider, pagination, relative position toggles, keyboard shortcut list. Include **Plugin compatibility** block if HS2 (Heelz / PE) or scroll a second crop for that section.
+> **Options** panel: UI scale **1.00×**, card width **280 px**, relative-layout toggles, and **HS2Heelz** tag rules (**Sitting** → heels off, **Standing** → heels on).
 
 ## Options panel
 

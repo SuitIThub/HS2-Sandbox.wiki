@@ -2,11 +2,11 @@
 
 ![Thumbnail capture overlay with green frame](images/pose-browser/pb-15-thumbnail-overlay.png)
 
-> **Screenshot** (`pb-15-thumbnail-overlay.png`): **Thumbnails…** or single-pose capture — overlay with draggable/resizable **green frame** over the Studio viewport, Capture / Skip / Auto-capture / Cancel buttons visible.
+> Thumbnail capture: green crop frame over the character in T-pose; **Capture 1/1: T-Pose** bar with **Capture**, **Skip**, **Auto-capture**, and **Cancel**.
 
 ![Group thumbnail capture with monocolor characters](images/pose-browser/pb-16-group-thumbnails.gif)
 
-> **GIF** (`pb-16-group-thumbnails.gif`, ~8 s): **Group thumbnails…** run — scene with multiple posed characters; capture overlay cycles or shows one member highlighted while others in Studio **simple color** (monocolor). Show one successful capture advancing to the next pose if possible.
+> **Group thumbnails…** for **Besties 01**: two characters posed back-to-back in the viewport while the browser shows the selected group member cards (**Besties 01A** / **01B**).
 
 ## Single-pose — **Thumbnails…**
 

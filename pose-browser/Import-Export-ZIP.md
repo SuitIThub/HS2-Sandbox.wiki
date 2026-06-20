@@ -6,9 +6,7 @@ Pose Browser reads/writes **`.zip`** packs with `manifest.json`, `metadata.json`
 
 ![ZIP import preview grid and folder destination footer](images/pose-browser/pb-14-import-preview.png)
 
-> **Screenshot** (`pb-14-import-preview.png`): After **Import…**, grid shows pack entries (not on-disk library) with import checkboxes; bottom bar in import mode; folder footer shows **Into:** destination and **Apply** / **Cancel**.
-
-> **Export** packs do not need a separate screenshot unless documenting **Export…** / **Export branch…** dialogs — reuse grid selection + file save dialog if added later (`pb-14b-export-dialog.png`).
+> Import preview: two checked pack entries in the grid; bottom bar reads **Import preview (tree branch): 2 of 2 checked**; folder footer shows **Into: (pose root)** and that the pack will create subfolder **Test**.
 
 Full spec: [Pose ZIP format](Pose-ZIP-Format)
 

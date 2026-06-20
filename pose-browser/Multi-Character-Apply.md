@@ -4,11 +4,11 @@ Apply **different poses to different characters** in one step (pairs, groups, ba
 
 ![Chars pane with male and female priority lists](images/pose-browser/pb-10-chars-pane.png)
 
-> **Screenshot** (`pb-10-chars-pane.png`): **Chars** docked pane open — Male and Female columns with names, ↑/↓ arrows, **Load characters from scene**, and male/female order toggle. Studio should show multiple characters selected.
+> **Chars** pane lists **Luna Clark** and **John**; the grid shows coupled pose groups with full-character and silhouette partner thumbnails.
 
 ![Apply to characters on a pose group](images/pose-browser/pb-11-multi-apply.gif)
 
-> **GIF** (`pb-11-multi-apply.gif`, ~6 s): Two (or more) characters in Studio; a **group entity** or multi-selected poses; click **Apply to characters…** — each character receives a different pose matching Male/Female tags or priority order.
+> **Apply to characters…** on group **10S2**: Luna Dark and Jake in the viewport receive the matching female and male poses from the selected group.
 
 ## When **Apply to characters…** appears
 

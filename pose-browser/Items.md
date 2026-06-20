@@ -4,7 +4,7 @@ Register Studio **workspace items** (props, accessories) per library pose for re
 
 ![Items pane with registered workspace props for one pose](images/pose-browser/pb-13-items-pane.png)
 
-> **Screenshot** (`pb-13-items-pane.png`): Single pose selected; **Items** pane docked. Show stored item list (checkboxes, rename/remove), load toggles (Position/Rotation/Scale/Load as free), and **Will add: …** or **Add selected item(s)** when Studio items are selected.
+> **Items** pane for pose **Sit on 3** (`DILDO PLAY` → **ON THE FLOOR**): stored prop **Dildo 2** with Position / Rotation / Scale load toggles and **Load Selection** / **Load All** buttons.
 
 ## Opening Items pane
 

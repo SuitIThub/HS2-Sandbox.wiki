@@ -10,11 +10,9 @@ Browse, tag, favorite, save, apply, and manage poses from **`UserData/studio/pos
 
 Open from the **pose icon** on the Studio left toolbar.
 
-> Screenshot/GIF assets: [`images/SCREENSHOTS.md`](images/SCREENSHOTS.md) — placeholders below mark missing files until uploaded to the wiki repo.
-
 ![Pose Browser icon on the Studio left toolbar](images/pose-browser/pb-01-toolbar-icon.png)
 
-> **Screenshot** (`pb-01-toolbar-icon.png`): Studio left sidebar with the **pose icon** visible among other module icons. Crop tight on the toolbar; highlight the pose icon if annotating.
+> Studio left toolbar with module icons; the **female silhouette** icon (third row from the bottom, center) opens Pose Browser.
 
 ## Table of contents
 
@@ -61,15 +59,15 @@ Window is resizable (bottom-right grip). **Full** layout docks side panels to th
 
 ![Pose Browser Full layout with labeled regions](images/pose-browser/pb-02-full-layout.png)
 
-> **Screenshot** (`pb-02-full-layout.png`): **Full** layout at default or 100% UI scale. Show top bar, folder tree, thumbnail grid (several cards), bottom selection bar, and at least one docked side pane (e.g. Tag filter or Options). Annotate or caption the main regions from the table above.
+> **Full** layout: folder tree on the left (`vible standing v0.4` selected), pose thumbnail grid in the center, bottom action bar, and the **Options** panel docked on the right (UI scale, card width, HS2Heelz compatibility).
 
 ![Pose Browser List layout](images/pose-browser/pb-03-list.png)
 
-> **Screenshot** (`pb-03-list.png`): **List** mode — folder tree plus text list of poses (no thumbnails).
+> **List** layout: folder tree and scrollable pose name list with pagination; a separate preview window shows the selected pose (`vible001`).
 
 ![Pose Browser Mini layout](images/pose-browser/pb-03-mini.png)
 
-> **Screenshot** (`pb-03-mini.png`): **Mini** mode — compact strip with Folder/Pose navigation and **Reapply**.
+> **Mini** layout: compact window with **Folder** / **Pose** arrow navigation, character strip, and **Reapply** button.
 
 ## HS2-only extras
 

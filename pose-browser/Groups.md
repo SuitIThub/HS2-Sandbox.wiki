@@ -4,7 +4,7 @@ A **pose group** is a named set of library poses in **`pose_groups.tsv`**, shown
 
 ![Pose group segment in the grid with header and member cards](images/pose-browser/pb-09-pose-group.png)
 
-> **Screenshot** (`pb-09-pose-group.png`): A **pose group** in the grid — bordered segment with `▦` header (name + group tags), several member cards inside. Optionally show **group entity** selected (header highlighted) and group action bar at bottom.
+> Folder **A Night To Remember**: pose groups **10S1**–**10S3** with separate male/female cards (partner shown as silhouette); group **10S2** selected with group action bar at the bottom.
 
 ## Creating & editing
 

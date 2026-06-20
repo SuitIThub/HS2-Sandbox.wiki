@@ -2,11 +2,11 @@
 
 ![Pose grid with thumbnails, favorites, and selection checkboxes](images/pose-browser/pb-07-grid-selection.png)
 
-> **Screenshot** (`pb-07-grid-selection.png`): Grid with several pose cards — mix of thumbnails, ★ favorites, tag lines, and 2–3 cards with checkboxes selected. Show pagination controls if Options use items per page > 0.
+> Grid in folder `vible standing v0.4`: `vible001` marked as favorite (★) and selected (yellow), `vible006` also selected (blue); pagination shows **Page 1/48**.
 
 ![Applying a pose by clicking a thumbnail](images/pose-browser/pb-08-apply-pose.gif)
 
-> **GIF** (`pb-08-apply-pose.gif`, ~4 s, loop): One character selected in Studio workspace. Left-click a pose thumbnail; character updates to that pose. Optionally show right-click apply without changing selection in a second loop or caption.
+> Left-click a pose thumbnail in the browser; the selected Studio character (`Lana Clark`) updates from T-pose to the chosen standing pose.
 
 ## Card layout
 

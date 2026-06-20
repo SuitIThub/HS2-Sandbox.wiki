@@ -2,7 +2,7 @@
 
 ![Pose Browser folder tree and browse modes](images/pose-browser/pb-04-folder-tree.png)
 
-> **Screenshot** (`pb-04-folder-tree.png`): Left folder panel showing **All poses**, **★ Favorites**, **Root only**, and an expanded folder with subfolders. Include the ↻ refresh control and folder footer (New folder / export actions if in Full layout).
+> Folder panel with **All poses**, **★ Favorites**, **Root only**, expanded **DILDO PLAY** subfolders, and footer actions (**Rename…**, **New folder…**, **Delete folder…**, **Export branch…**).
 
 ## Paths
 
@@ -48,7 +48,7 @@ After **Move…** or **Copy…**:
 
 ![Move or copy destination picker in folder footer](images/pose-browser/pb-05-move-copy-footer.png)
 
-> **Screenshot** (`pb-05-move-copy-footer.png`): After starting **Move…** or **Copy…**, show footer with **Apply** / **Cancel** at top, a highlighted destination folder (or Root only), and the grid still showing the selected pose cards (destination-pick mode).
+> **Copy to folder…** mode: pose `vible001` selected in the grid; folder footer shows **Into: Test** with **Apply** / **Cancel**; hint text at the bottom explains picking the destination in the tree.
 
 ---
 
