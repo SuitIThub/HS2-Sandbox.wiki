@@ -6,7 +6,7 @@
 
 ![Applying a pose by clicking a thumbnail](images/pose-browser/pb-08-apply-pose.gif)
 
-> Left-click a pose thumbnail in the browser; the selected Studio character (`Lana Clark`) updates from T-pose to the chosen standing pose.
+> Left-click a pose thumbnail in the browser; the selected Studio character (`Luna Clark`) updates from T-pose to the chosen standing pose.
 
 ## Card layout
 
