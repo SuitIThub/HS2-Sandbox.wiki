@@ -66,7 +66,7 @@ Until the file exists, GitHub Wiki shows a broken image icon — add the file un
 | `pb-13-items-pane.png` | [pose-browser/Items](Items) |
 | `pb-14-import-preview.png` | [pose-browser/Import-Export-ZIP](Import-Export-ZIP) |
 | `pb-15-thumbnail-overlay.png` | [pose-browser/Thumbnails](Thumbnails) |
-| `pb-16-group-thumbnails.gif` | [pose-browser/Thumbnails](Thumbnails) |
+| `pb-16-group-thumbnail.gif` | [pose-browser/Thumbnails](Thumbnails) |
 | `pb-17-options-pane.png` | [pose-browser/Options-and-Data](Options-and-Data) |
 
 ## Checklist (Anim Browser)

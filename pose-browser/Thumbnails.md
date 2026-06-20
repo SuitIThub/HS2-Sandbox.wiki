@@ -4,9 +4,9 @@
 
 > Thumbnail capture: green crop frame over the character in T-pose; **Capture 1/1: T-Pose** bar with **Capture**, **Skip**, **Auto-capture**, and **Cancel**.
 
-![Group thumbnail capture with monocolor characters](images/pose-browser/pb-16-group-thumbnails.gif)
+![Group thumbnail capture with monocolor partner character](images/pose-browser/pb-16-group-thumbnail.gif)
 
-> **Group thumbnails…** for **Besties 01**: two characters posed back-to-back in the viewport while the browser shows the selected group member cards (**Besties 01A** / **01B**).
+> **Group thumbnails…** on **Besties 02**: Luna Clark and Seraphina Clark stay posed together while the capture overlay frames the scene; the non-focus character appears in **magenta simple color**. The bar shows **Group thumb 1 / 2: Besties 02A** (then **Auto 2 / 2: Besties 02B**); **Auto-capture** writes thumbnails for **02A** and **02B** into the grid.
 
 ## Single-pose — **Thumbnails…**
 
