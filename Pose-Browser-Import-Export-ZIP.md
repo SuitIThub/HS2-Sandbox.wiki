@@ -4,6 +4,12 @@ Pose Browser reads/writes **`.zip`** packs with `manifest.json`, `metadata.json`
 
 > **Critical:** ZIP entries must use **compression method 0 (stored)**. Deflate packs **fail** to import.
 
+![ZIP import preview grid and folder destination footer](images/pose-browser/pb-14-import-preview.png)
+
+> **Screenshot** (`pb-14-import-preview.png`): After **Import…**, grid shows pack entries (not on-disk library) with import checkboxes; bottom bar in import mode; folder footer shows **Into:** destination and **Apply** / **Cancel**.
+
+> **Export** packs do not need a separate screenshot unless documenting **Export…** / **Export branch…** dialogs — reuse grid selection + file save dialog if added later (`pb-14b-export-dialog.png`).
+
 Full spec: [Pose ZIP format](Pose-ZIP-Format)
 
 ## Import… (top bar)

@@ -10,6 +10,12 @@ Browse Studio's **animation catalog**, apply animations, reorganize categories, 
 
 Open from the **anim icon** on the Studio left toolbar.
 
+> Screenshot/GIF assets: [`images/SCREENSHOTS.md`](images/SCREENSHOTS.md) — placeholders below mark missing files until uploaded to the wiki repo.
+
+![Anim Browser icon on the Studio left toolbar](images/anim-browser/ab-01-toolbar-icon.png)
+
+> **Screenshot** (`ab-01-toolbar-icon.png`): Studio left sidebar with the **anim icon** visible. Crop on the toolbar; highlight the anim icon if annotating.
+
 ## Table of contents
 
 Read this guide in order, or jump to a topic:
@@ -48,9 +54,17 @@ Read this guide in order, or jump to a topic:
 | **Characters pane** | Priority list |
 | **Review pane** | Confirm merges/groups before applying |
 
+![Anim Browser main window layout](images/anim-browser/ab-02-full-layout.png)
+
+> **Screenshot** (`ab-02-full-layout.png`): Main window with category tree (one group expanded), animation grid, top bar (Grid/List, Controls, search, character summary). Optional: Controls pane docked on the right.
+
 ## HS2 hover preview
 
 On HS2 only, hovering animation cards can show a **3D preview** via `AnimPreviewStage` (embedded rig + GL renderer). Not available on KKS/KK builds.
+
+![HS2 hover preview on an animation card](images/anim-browser/ab-03-hover-preview.gif)
+
+> **GIF** (`ab-03-hover-preview.gif`, HS2 only, ~4 s, loop): Grid view; move cursor over an animation card without clicking. Show the embedded rig preview appearing/updating on hover, then moving to another card. Capture at readable UI scale.
 
 ## Keyboard shortcuts
 

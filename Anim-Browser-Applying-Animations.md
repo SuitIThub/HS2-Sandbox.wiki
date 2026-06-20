@@ -1,5 +1,13 @@
 # Anim Browser — applying animations
 
+![Grouped animation card with m/f and in/loop/out role buttons](images/anim-browser/ab-07-grouped-card.png)
+
+> **Screenshot** (`ab-07-grouped-card.png`): A **grouped card** in the grid with role buttons visible (**m** / **f**, or **in** / **loop** / **out**, or numbered variants). Hover tooltip showing original Studio name is a plus.
+
+![Click grouped card role button to apply variant](images/anim-browser/ab-08-apply-animation.gif)
+
+> **GIF** (`ab-08-apply-animation.gif`, ~4 s): Two characters selected; click a grouped card’s **m** or **f** button (or a single animation tile) — both receive the correct variant. Show paired animation starting.
+
 ## Single click apply
 
 Clicking an animation applies it to **every** character currently selected in Studio.

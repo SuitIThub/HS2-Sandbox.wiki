@@ -1,5 +1,13 @@
 # Pose Browser — thumbnails
 
+![Thumbnail capture overlay with green frame](images/pose-browser/pb-15-thumbnail-overlay.png)
+
+> **Screenshot** (`pb-15-thumbnail-overlay.png`): **Thumbnails…** or single-pose capture — overlay with draggable/resizable **green frame** over the Studio viewport, Capture / Skip / Auto-capture / Cancel buttons visible.
+
+![Group thumbnail capture with monocolor characters](images/pose-browser/pb-16-group-thumbnails.gif)
+
+> **GIF** (`pb-16-group-thumbnails.gif`, ~8 s): **Group thumbnails…** run — scene with multiple posed characters; capture overlay cycles or shows one member highlighted while others in Studio **simple color** (monocolor). Show one successful capture advancing to the next pose if possible.
+
 ## Single-pose — **Thumbnails…**
 
 Select one or more poses (checkboxes) → **Thumbnails…** in bottom bar.

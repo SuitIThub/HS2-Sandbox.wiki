@@ -1,5 +1,9 @@
 # Anim Browser — characters & options
 
+![Characters priority pane and Options with UI scale](images/anim-browser/ab-14-characters-pane.png)
+
+> **Screenshot** (`ab-14-characters-pane.png`): Split or stacked crops: (1) **Characters** pane with ordered list and ↑/↓ arrows; (2) **Options** pane showing UI scale, card size, Hide non-Studio lists, Group controls by proximity. Top bar showing `n selected` characters if possible.
+
 ## Characters pane
 
 Top bar shows Studio selection: none / one name / *n* selected.

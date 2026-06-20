@@ -42,8 +42,8 @@ Each plugin module has a **start page with a table of contents**. Detail pages e
 
 | Module | Description | Manual |
 |--------|-------------|--------|
-| **Pose Browser** | Pose library under `UserData/studio/pose` | [Pose Browser](Pose-Browser) |
-| **Anim Browser** | Animation catalog with grouping and playback | [Anim Browser](Anim-Browser) |
+| **Pose Browser** | Pose library under `UserData/studio/pose` | [Pose Browser](Pose-Browser) · [screenshot checklist](images/SCREENSHOTS.md) |
+| **Anim Browser** | Animation catalog with grouping and playback | [Anim Browser](Anim-Browser) · [screenshot checklist](images/SCREENSHOTS.md) |
 
 ## More wiki pages
 

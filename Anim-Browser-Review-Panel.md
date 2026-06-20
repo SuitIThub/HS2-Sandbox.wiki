@@ -2,6 +2,10 @@
 
 Opens for every **group** or **merge** operation. Nothing saved until **Confirm**; **Cancel** discards all staged changes.
 
+![Merge review panel with gender and phase assignments](images/anim-browser/ab-13-review-panel.png)
+
+> **Screenshot** (`ab-13-review-panel.png`): Docked **review** pane during a category merge or grid group — proposed cards under sub-category headings, **Gender** / **Phase** buttons, Skip / As singles / Confirm / Cancel. Show at least one editable row.
+
 ## Controls
 
 | Control | Effect |

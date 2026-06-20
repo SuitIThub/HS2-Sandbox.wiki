@@ -10,6 +10,12 @@ Browse, tag, favorite, save, apply, and manage poses from **`UserData/studio/pos
 
 Open from the **pose icon** on the Studio left toolbar.
 
+> Screenshot/GIF assets: [`images/SCREENSHOTS.md`](images/SCREENSHOTS.md) — placeholders below mark missing files until uploaded to the wiki repo.
+
+![Pose Browser icon on the Studio left toolbar](images/pose-browser/pb-01-toolbar-icon.png)
+
+> **Screenshot** (`pb-01-toolbar-icon.png`): Studio left sidebar with the **pose icon** visible among other module icons. Crop tight on the toolbar; highlight the pose icon if annotating.
+
 ## Table of contents
 
 Read this guide in order, or jump to a topic:
@@ -52,6 +58,14 @@ Read this guide in order, or jump to a topic:
 | **Side panes** | Help, Options, Tag filter, Chars, Sort, History, Stash, Items |
 
 Window is resizable (bottom-right grip). **Full** layout docks side panels to the right; **List/Mini** are compact modes.
+
+![Pose Browser Full layout with labeled regions](images/pose-browser/pb-02-full-layout.png)
+
+> **Screenshot** (`pb-02-full-layout.png`): **Full** layout at default or 100% UI scale. Show top bar, folder tree, thumbnail grid (several cards), bottom selection bar, and at least one docked side pane (e.g. Tag filter or Options). Annotate or caption the main regions from the table above.
+
+![Pose Browser List and Mini layout modes](images/pose-browser/pb-03-list-mini.png)
+
+> **Screenshot** (`pb-03-list-mini.png`): Two crops or a side-by-side: **List** mode (folder + text list) and **Mini** mode (compact strip with Folder/Pose arrows). Same library folder in both if possible.
 
 ## HS2-only extras
 

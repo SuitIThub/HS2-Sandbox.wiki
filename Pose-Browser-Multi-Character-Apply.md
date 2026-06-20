@@ -2,6 +2,14 @@
 
 Apply **different poses to different characters** in one step (pairs, groups, batch untagged poses).
 
+![Chars pane with male and female priority lists](images/pose-browser/pb-10-chars-pane.png)
+
+> **Screenshot** (`pb-10-chars-pane.png`): **Chars** docked pane open — Male and Female columns with names, ↑/↓ arrows, **Load characters from scene**, and male/female order toggle. Studio should show multiple characters selected.
+
+![Apply to characters on a pose group](images/pose-browser/pb-11-multi-apply.gif)
+
+> **GIF** (`pb-11-multi-apply.gif`, ~6 s): Two (or more) characters in Studio; a **group entity** or multi-selected poses; click **Apply to characters…** — each character receives a different pose matching Male/Female tags or priority order.
+
 ## When **Apply to characters…** appears
 
 | Selection | Button |

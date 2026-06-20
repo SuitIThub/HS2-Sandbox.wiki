@@ -2,6 +2,10 @@
 
 Register Studio **workspace items** (props, accessories) per library pose for respawn on reload.
 
+![Items pane with registered workspace props for one pose](images/pose-browser/pb-13-items-pane.png)
+
+> **Screenshot** (`pb-13-items-pane.png`): Single pose selected; **Items** pane docked. Show stored item list (checkboxes, rename/remove), load toggles (Position/Rotation/Scale/Load as free), and **Will add: …** or **Add selected item(s)** when Studio items are selected.
+
 ## Opening Items pane
 
 1. Select **exactly one** on-disk pose (not import preview)

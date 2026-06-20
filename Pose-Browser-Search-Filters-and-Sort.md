@@ -1,5 +1,9 @@
 # Pose Browser — search, filters & sort
 
+![Tag filter pane with include and exclude states](images/pose-browser/pb-06-tag-filter.png)
+
+> **Screenshot** (`pb-06-tag-filter.png`): Docked **Tag filter** pane open. Show at least one tag in **+ include**, one in **− exclude**, and the top-bar label like `Tags (+1 −1)`. Optional: AND/OR toggle visible.
+
 ## Text search
 
 - Filters the **current grid source** by display name and path

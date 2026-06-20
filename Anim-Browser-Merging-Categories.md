@@ -4,6 +4,10 @@ Merging reshapes the **category tree** — non-destructive display layer. Nothin
 
 Select tree nodes (**Ctrl+click** for multiple) → tree action bar.
 
+![Category tree with multi-selected nodes and merge action bar](images/anim-browser/ab-12-tree-merge.png)
+
+> **Screenshot** (`ab-12-tree-merge.png`): Left tree with **Ctrl+click** multi-selection (two sub-categories or two groups). Tree action bar visible — **Merge categories…** or **Merge groups…** enabled (or disabled with hover tooltip explaining why).
+
 Every merge opens the [Review panel](Anim-Browser-Review-Panel) before saving.
 
 ## Merge categories (same group)

@@ -52,6 +52,7 @@ When updating module behavior, update:
 | `Pose-Browser-*.md` | `docs/PoseBrowser-HS2Wiki-Manual.md` |
 | `Anim-Browser-*.md` | `docs/AnimBrowser-HS2Wiki-Manual.md` |
 | `Pose-ZIP-Format.md` | `docs/POSE_ZIP_FORMAT.md` |
+| `images/SCREENSHOTS.md` | Screenshot/GIF checklist for Pose & Anim Browser |
 
 HS2Wiki in-game pages are registered separately via `PoseBrowserWikiRegistration` / `AnimBrowserWikiRegistration`.
 

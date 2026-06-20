@@ -2,6 +2,10 @@
 
 Temporary **FK/IK clipboard** — does not create library files. Separate from **History** (automatic per-character undo).
 
+![Floating pose stash window beside Studio](images/pose-browser/pb-12-stash-float.png)
+
+> **Screenshot** (`pb-12-stash-float.png`): **Stash** UI with at least one saved entry (timestamp label). Prefer **floating** window (undocked) with **Dock** / **Float** controls visible; optional second crop of docked stash beside main browser.
+
 ## Opening
 
 | Control | Behavior |
