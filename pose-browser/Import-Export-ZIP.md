@@ -4,7 +4,7 @@ Pose Browser reads/writes **`.zip`** packs with `manifest.json`, `metadata.json`
 
 > **Critical:** ZIP entries must use **compression method 0 (stored)**. Deflate packs **fail** to import.
 
-![ZIP import preview grid and folder destination footer](../images/pose-browser/pb-14-import-preview.png)
+![ZIP import preview grid and folder destination footer](images/pose-browser/pb-14-import-preview.png)
 
 > Import preview: two checked pack entries in the grid; bottom bar reads **Import preview (tree branch): 2 of 2 checked**; folder footer shows **Into: (pose root)** and that the pack will create subfolder **Test**.
 

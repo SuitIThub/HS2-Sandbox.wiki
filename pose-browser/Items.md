@@ -2,7 +2,7 @@
 
 Register Studio **workspace items** (props, accessories) per library pose for respawn on reload.
 
-![Items pane with registered workspace props for one pose](../images/pose-browser/pb-13-items-pane.png)
+![Items pane with registered workspace props for one pose](images/pose-browser/pb-13-items-pane.png)
 
 > **Items** pane for pose **Sit on 3** (`DILDO PLAY` → **ON THE FLOOR**): stored prop **Dildo 2** with Position / Rotation / Scale load toggles and **Load Selection** / **Load All** buttons.
 

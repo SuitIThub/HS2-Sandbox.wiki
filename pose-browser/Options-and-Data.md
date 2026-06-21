@@ -1,6 +1,6 @@
 # Pose Browser — options & data
 
-![Options pane and plugin compatibility section](../images/pose-browser/pb-17-options-pane.png)
+![Options pane and plugin compatibility section](images/pose-browser/pb-17-options-pane.png)
 
 > **Options** panel: UI scale **1.00×**, card width **280 px**, relative-layout toggles, and **HS2Heelz** tag rules (**Sitting** → heels off, **Standing** → heels on).
 

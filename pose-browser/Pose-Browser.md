@@ -10,7 +10,7 @@ Browse, tag, favorite, save, apply, and manage poses from **`UserData/studio/pos
 
 Open from the **pose icon** on the Studio left toolbar.
 
-![Green Pose Browser button on the Studio left toolbar](../images/pose-browser/pb-01-toolbar-icon.png)
+![Green Pose Browser button on the Studio left toolbar](images/pose-browser/pb-01-toolbar-icon.png)
 
 > Studio left toolbar with module icons; the **green** button with a falling-person silhouette (right column, row above Wiki) opens Pose Browser — not the white female head icon beside it.
 
@@ -57,15 +57,15 @@ Read this guide in order, or jump to a topic:
 
 Window is resizable (bottom-right grip). **Full** layout docks side panels to the right; **List/Mini** are compact modes.
 
-![Pose Browser Full layout with labeled regions](../images/pose-browser/pb-02-full-layout.png)
+![Pose Browser Full layout with labeled regions](images/pose-browser/pb-02-full-layout.png)
 
 > **Full** layout: folder tree on the left (`vible standing v0.4` selected), pose thumbnail grid in the center, bottom action bar, and the **Options** panel docked on the right (UI scale, card width, HS2Heelz compatibility).
 
-![Pose Browser List layout](../images/pose-browser/pb-03-list.png)
+![Pose Browser List layout](images/pose-browser/pb-03-list.png)
 
 > **List** layout: folder tree and scrollable pose name list with pagination; a separate preview window shows the selected pose (`vible001`).
 
-![Pose Browser Mini layout](../images/pose-browser/pb-03-mini.png)
+![Pose Browser Mini layout](images/pose-browser/pb-03-mini.png)
 
 > **Mini** layout: compact window with **Folder** / **Pose** arrow navigation, character strip, and **Reapply** button.
 

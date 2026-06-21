@@ -10,7 +10,7 @@ Browse Studio's **animation catalog**, apply animations, reorganize categories, 
 
 Open from the **anim icon** on the Studio left toolbar.
 
-![Anim Browser toggle on the Studio left toolbar](../images/anim-browser/ab-01-toolbar-icon.png)
+![Anim Browser toggle on the Studio left toolbar](images/anim-browser/ab-01-toolbar-icon.png)
 
 > Studio left toolbar: **Anim Browser** toggle — white leaping-runner icon on a **green** square when active (second row, right column). Not the green falling-person **Pose Browser** icon further down the bar.
 
@@ -55,7 +55,7 @@ Read this guide in order, or jump to a topic:
 | **Review pane** | Confirm merges/groups before applying |
 | **Options pane** | UI scale, card size, catalog filter, hover preview, thumbnail capture |
 
-![Anim Browser main window layout](../images/anim-browser/ab-02-full-layout.png)
+![Anim Browser main window layout](images/anim-browser/ab-02-full-layout.png)
 
 > Main window with **Character → Walking & Running** selected: eight animation cards (`Running 1`–`Running 2`, `Walking 1`–`Walking 4`, …), top bar (**Grid**, **Controls**, search, **Character: Luna Clark**), and content bar (**1 selected**, **Capture thumbnail…**).
 
@@ -73,7 +73,7 @@ On **HS2 only**, hovering animation cards in **grid view** can show a **live sti
 
 Stored PNG thumbnails (see [Thumbnails](Thumbnails)) show when not hovering. KKS/KK builds have no preview stage.
 
-![HS2 hover preview on an animation card](../images/anim-browser/ab-03-hover-preview.gif)
+![HS2 hover preview on an animation card](images/anim-browser/ab-03-hover-preview.gif)
 
 > **Walking & Running** grid (HS2): hovering **Running 1** or **Walking 1** shows a cyan stick-figure preview on the card; other cards keep Luna Clark thumbnails (umbrella on **Walking 3**, serving tray on **Walking 4**) — **Luna Clark** stands in the viewport beside the browser.
 

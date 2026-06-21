@@ -2,11 +2,11 @@
 
 Open **Controls** from top bar. Shows content when selected character(s) have a loaded animation.
 
-![Docked Controls pane with speed, scrub, and loop toggles](../images/anim-browser/ab-09-docked-controls.png)
+![Docked Controls pane with speed, scrub, and loop toggles](images/anim-browser/ab-09-docked-controls.png)
 
 > **Group H → Cowgirl**, **Fast Loop** on **Luna Clark**, **Seraphina Clark**, and **John**: **Controls** docked beside the main window — **Time** ~0.16 s / 1.33 s, **Speed** 1.00×, **Motion** 0.99, per-character **Height** / **Breast** sliders, **Show items**, **Force loop**, **Restart animation**.
 
-![Float Controls window and scrub playback](../images/anim-browser/ab-10-floating-controls.gif)
+![Float Controls window and scrub playback](images/anim-browser/ab-10-floating-controls.gif)
 
 > Undocked **Controls** with the main Anim Browser closed: **Fast Loop** at **2.13×** speed, timeline scrubbed (~0.07 s / 1.35 s) — cowgirl pose updates live in the viewport.
 

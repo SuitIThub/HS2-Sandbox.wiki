@@ -4,7 +4,7 @@ Merging reshapes the **category tree** — non-destructive display layer. Nothin
 
 Select tree nodes (**Ctrl+click** for multiple) → tree action bar.
 
-![Category tree with multi-selected nodes and merge action bar](../images/anim-browser/ab-12-tree-merge.gif)
+![Category tree with multi-selected nodes and merge action bar](images/anim-browser/ab-12-tree-merge.gif)
 
 > **Gift Service** and **Male Service** highlighted in the category tree → **Merge groups…** → **Review merge: Service** lists groups (**Fast Loop**, **Slow Loop**, **Start drinking**, …) with **Save as** fields, gender buttons, and **Skip all** / **As singles** per group → **Confirm**.
 

@@ -2,7 +2,7 @@
 
 Bundle related animations into **one card** with role buttons (m/f, in/loop/out).
 
-![Select animations with checkboxes and open Group selected](../images/anim-browser/ab-11-group-selected.gif)
+![Select animations with checkboxes and open Group selected](images/anim-browser/ab-11-group-selected.gif)
 
 > **Lesbian → Rear Desk Cunnilingus**: check two **About To Begin** cards (**2 selected**) → **Group selected…** → **Group Review** assigns **f** slots **1** and **2**, **Save as: About To Begin** → **Confirm**.
 

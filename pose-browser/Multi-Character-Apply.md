@@ -2,11 +2,11 @@
 
 Apply **different poses to different characters** in one step (pairs, groups, batch untagged poses).
 
-![Chars pane with male and female priority lists](../images/pose-browser/pb-10-chars-pane.png)
+![Chars pane with male and female priority lists](images/pose-browser/pb-10-chars-pane.png)
 
 > **Chars** pane lists **Luna Clark** and **John**; the grid shows coupled pose groups with full-character and silhouette partner thumbnails.
 
-![Apply to characters on a pose group](../images/pose-browser/pb-11-multi-apply.gif)
+![Apply to characters on a pose group](images/pose-browser/pb-11-multi-apply.gif)
 
 > **Apply to characters…** on group **10S2**: Luna Dark and Jake in the viewport receive the matching female and male poses from the selected group.
 

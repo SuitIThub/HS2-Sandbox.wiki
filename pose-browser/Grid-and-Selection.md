@@ -1,10 +1,10 @@
 # Pose Browser — grid & selection
 
-![Pose grid with thumbnails, favorites, and selection checkboxes](../images/pose-browser/pb-07-grid-selection.png)
+![Pose grid with thumbnails, favorites, and selection checkboxes](images/pose-browser/pb-07-grid-selection.png)
 
 > Grid in folder `vible standing v0.4`: `vible001` marked as favorite (★) and selected (yellow), `vible006` also selected (blue); pagination shows **Page 1/48**.
 
-![Applying a pose by clicking a thumbnail](../images/pose-browser/pb-08-apply-pose.gif)
+![Applying a pose by clicking a thumbnail](images/pose-browser/pb-08-apply-pose.gif)
 
 > Left-click a pose thumbnail in the browser; the selected Studio character (`Luna Clark`) updates from T-pose to the chosen standing pose.
 

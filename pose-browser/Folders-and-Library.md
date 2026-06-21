@@ -1,6 +1,6 @@
 # Pose Browser — folders & library
 
-![Pose Browser folder tree and browse modes](../images/pose-browser/pb-04-folder-tree.png)
+![Pose Browser folder tree and browse modes](images/pose-browser/pb-04-folder-tree.png)
 
 > Folder panel with **All poses**, **★ Favorites**, **Root only**, expanded **DILDO PLAY** subfolders, and footer actions (**Rename…**, **New folder…**, **Delete folder…**, **Export branch…**).
 
@@ -46,7 +46,7 @@ After **Move…** or **Copy…**:
 4. **All poses** is grayed until Apply/Cancel
 5. **Import** uses the same footer flow
 
-![Move or copy destination picker in folder footer](../images/pose-browser/pb-05-move-copy-footer.png)
+![Move or copy destination picker in folder footer](images/pose-browser/pb-05-move-copy-footer.png)
 
 > **Copy to folder…** mode: pose `vible001` selected in the grid; folder footer shows **Into: Test** with **Apply** / **Cancel**; hint text at the bottom explains picking the destination in the tree.
 

@@ -1,6 +1,6 @@
 # Pose Browser — search, filters & sort
 
-![Tag filter pane with include and exclude states](../images/pose-browser/pb-06-tag-filter.png)
+![Tag filter pane with include and exclude states](images/pose-browser/pb-06-tag-filter.png)
 
 > **Tag filter** pane with **+ Standing** included (green) and **− Posing** excluded (red); main grid shows poses from **All poses** matching the active filters.
 

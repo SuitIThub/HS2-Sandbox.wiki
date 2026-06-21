@@ -39,7 +39,7 @@ Use lowercase, hyphens, and a short topic slug: `pb-03-tag-filter.png`, `ab-07-g
 Each placeholder uses:
 
 ```markdown
-![Alt text](../images/pose-browser/pb-XX-slug.png)
+![Alt text](images/pose-browser/pb-XX-slug.png)
 
 > Descriptive caption matching what the screenshot shows…
 ```

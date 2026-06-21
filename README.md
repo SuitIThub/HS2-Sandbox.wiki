@@ -82,7 +82,7 @@ Do **not** name subfolder overview pages `Home.md` — that collides with the wi
 
 After reorganizing folders or renaming pages, run `.\scripts\fix-wiki-links.ps1` to rewrite internal links, then sync.
 
-Image paths are **relative to the markdown file**. Pages under `pose-browser/` or `anim-browser/` must use `../images/…` (e.g. `../images/anim-browser/ab-01-toolbar-icon.png`). Only root pages such as `Home.md` can use `images/…` directly.
+Image paths use the wiki-root form `images/pose-browser/pb-01-toolbar-icon.png` (same from any subfolder page — GitHub Wiki resolves these from the repository root, not from the page folder).
 
 ## Adding screenshots
 
