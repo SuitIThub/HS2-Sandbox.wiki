@@ -53,6 +53,7 @@ Use **Configuration Manager** or edit these files while Studio is closed.
 | Path | Used by |
 |------|---------|
 | `UserData/studio/pose/` | Pose Browser library root |
+| `UserData/com.hs2.sandbox/anim_thumbnails/` | Anim Browser captured grid PNGs |
 | `UserData/chara/` | Timeline `ReplaceCharaCardCommand` |
 | `UserData/coordinate/female\|male/` | Timeline `LoadCoordinateCardCommand` |
 | `UserData/Timeline/` | Default timeline folder hint |
@@ -96,7 +97,23 @@ Section **`Anim Browser`**:
 | Key | Meaning |
 |-----|---------|
 | UI scale | Whole-browser scaling |
-| Card width | Grid thumbnail minimum width |
-| Auto translate | XUnity Auto Translator hook |
+| Card column width (px) | Grid card minimum width |
+| Auto translate names | XUnity Auto Translator for animation/category names |
 
-→ [Keyboard shortcuts](Keyboard-Shortcuts) · [Pose ZIP format](Pose-ZIP-Format)
+### `anim_browser_options.json` (selected keys)
+
+| Key | Meaning |
+|-----|---------|
+| `viewMode` | Grid vs list |
+| `gridWindow*` / `listWindow*` | Separate window geometry per view |
+| `cardCellSize` | Grid card width |
+| `hideNonStudioCatalogAnimations` | Filter H-scene-only catalog entries |
+| `enableHoverPreview` | HS2 stick-figure hover preview |
+| `previewCameraMode` | 0 = frontal … 4 = rotating with dwell |
+| `previewCameraRotateSpeed` | Orbit speed (°/s) |
+| `previewCameraPitch` | Camera vertical tilt |
+| `controlsGroupByProximity` | Merge playback boxes by world distance |
+| `controlsPreferUndocked` | Open Controls floating by default |
+| `showControlsPane` / `showCharacterConfigPane` / … | Docked panel visibility |
+
+→ [Keyboard shortcuts](Keyboard-Shortcuts) · [Anim Browser — options](Characters-and-Options) · [Pose ZIP format](Pose-ZIP-Format)

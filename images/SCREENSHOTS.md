@@ -87,3 +87,4 @@ Until the file exists, GitHub Wiki shows a broken image icon — add the file un
 | `ab-12-tree-merge.png` | [anim-browser/Merging-Categories](Merging-Categories) |
 | `ab-13-review-panel.png` | [anim-browser/Review-Panel](Review-Panel) |
 | `ab-14-characters-pane.png` | [anim-browser/Characters-and-Options](Characters-and-Options) |
+| `ab-15-thumbnail-capture.png` | [anim-browser/Thumbnails](Thumbnails) — capture overlay (optional) |

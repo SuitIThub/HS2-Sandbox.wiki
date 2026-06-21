@@ -25,14 +25,26 @@ Tree shows merged nodes and residual entries from partial unmerges.
 
 | View | Best for |
 |------|----------|
-| **Grid** | Visual browsing; thumbnail size = Options → Card size |
-| **List** | Scanning names quickly |
+| **Grid** | Visual browsing; card size in Options; stored PNGs or HS2 hover preview on thumbnails |
+| **List** | Scanning names quickly; HS2 hover preview on row hover |
 
 Each view saves its own window geometry.
 
 ## Search
 
 Filters selected sub-category by animation name. If **sub-category name** matches, its animations show too (dimmed when only category matched). Clear search box to reset.
+
+Category and animation names can be **auto-translated** when XUnity Auto Translator is installed (BepInEx → Anim Browser → **Auto translate names**, default on).
+
+## Thumbnails on cards
+
+Grid cards show, in order of preference:
+
+1. **HS2 hover preview** while the cursor is on the card (if enabled)
+2. **Captured PNG** from `UserData/com.hs2.sandbox/anim_thumbnails/` (if present)
+3. Catalog placeholder image
+
+Capture workflow: [Thumbnails](Thumbnails).
 
 ## Hide non-Studio lists
 

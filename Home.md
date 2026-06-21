@@ -45,7 +45,7 @@ Wiki sources are grouped by folder: `getting-started/`, `hs2/`, `pose-browser/`,
 | Module | Description | Manual |
 |--------|-------------|--------|
 | **Pose Browser** | Pose library under `UserData/studio/pose` | [Pose Browser](Pose-Browser) · [screenshot checklist](images/SCREENSHOTS.md) |
-| **Anim Browser** | Animation catalog with grouping and playback | [Anim Browser](Anim-Browser) · [screenshot checklist](images/SCREENSHOTS.md) |
+| **Anim Browser** | Animation catalog, grouping, playback, thumbnails & HS2 hover preview | [Anim Browser](Anim-Browser) · [screenshot checklist](images/SCREENSHOTS.md) |
 
 ## More wiki pages
 

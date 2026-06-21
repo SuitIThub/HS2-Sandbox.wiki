@@ -26,7 +26,7 @@ Grouped cards come from your [Grouping](Grouping) or [merge review](Review-Panel
 
 ## Select without applying
 
-Use card **checkbox** to select for grouping without applying. Content action bar shows count and actions.
+Use card **checkbox** to select for grouping or **Capture thumbnail(s)…** without applying. Content action bar shows count and actions.
 
 ## Multi-character & paired animations
 

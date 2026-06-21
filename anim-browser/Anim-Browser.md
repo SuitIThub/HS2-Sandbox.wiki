@@ -28,17 +28,19 @@ Read this guide in order, or jump to a topic:
 6. [Grouping animations](Grouping)
 7. [Merging categories & groups](Merging-Categories)
 8. [Review panel](Review-Panel)
-9. [Characters & options](Characters-and-Options)
+9. [Thumbnails](Thumbnails)
+10. [Characters & options](Characters-and-Options)
 
 ## What it does
 
 - Category tree: **groups → sub-categories → animations**
-- Grid and list views with search
+- Grid and list views with search and optional name translation (XUnity)
 - One-click apply to selected Studio characters
-- Playback controls (speed, pause, scrub, loop, restart)
+- Playback controls (speed, pause, scrub, loop, motion/pattern, per-character extras)
 - **Non-destructive reorganization**: rename, group animations into cards, merge categories/groups
+- **Thumbnail capture** to `UserData/com.hs2.sandbox/anim_thumbnails/` (Options or selection bar)
 - Character priority for multi-character apply
-- Optional auto-translate (XUnity)
+- **HS2:** live **hover preview** (embedded stick-figure rig) with configurable camera
 - Persists organization in JSON under BepInEx config
 
 > All reorganization is a **display layer** over the real Studio catalog. The catalog is never modified; merges and groups can be undone.
@@ -53,6 +55,7 @@ Read this guide in order, or jump to a topic:
 | **Controls pane** | Playback — docked or floating |
 | **Characters pane** | Priority list |
 | **Review pane** | Confirm merges/groups before applying |
+| **Options pane** | UI scale, card size, catalog filter, hover preview, thumbnail capture |
 
 ![Anim Browser main window layout](images/anim-browser/ab-02-full-layout.png)
 
@@ -60,7 +63,17 @@ Read this guide in order, or jump to a topic:
 
 ## HS2 hover preview
 
-On HS2 only, hovering animation cards can show a **3D preview** via `AnimPreviewStage` (embedded rig + GL renderer). Not available on KKS/KK builds.
+On **HS2 only**, hovering animation cards in **grid view** can show a **live stick-figure preview** (`AnimPreviewStage` — embedded skeleton + GL renderer). No Studio character is required; the rig samples the animation clip off-screen.
+
+**Options → Hover animation preview** toggles the feature. When enabled:
+
+| Setting | Effect |
+|---------|--------|
+| **Preview camera angle** | Full frontal (0°), front-side (45°), side (90°), rotating, or rotating with 2 s pauses at 0° / 45° / 90° |
+| **Rotation speed** | Orbit speed for rotating modes (10–240 °/s) |
+| **Camera pitch** | Vertical tilt (−90° bottom-up … +90° top-down; default ~10°) |
+
+Stored PNG thumbnails (see [Thumbnails](Thumbnails)) show when not hovering. KKS/KK builds have no preview stage.
 
 ![HS2 hover preview on an animation card](images/anim-browser/ab-03-hover-preview.gif)
 

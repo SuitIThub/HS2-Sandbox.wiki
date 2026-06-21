@@ -35,7 +35,8 @@ Most Better Repacks already include these APIs. Sandbox plugins should load **af
 | **Son Scale** | Optional: **Studio Better Penetration** for cleaner length integration |
 | **Pose Browser (all games)** | Optional: **HS2PE** (HS2) or **KKPE** (KK, KKS) for PE compat — Advanced Mode breast/butt data in poses |
 | **Pose Browser (HS2)** | Optional: **HS2Heelz**, **HS2Wiki** (F3 help) |
-| **Anim Browser (HS2)** | Optional: **HS2Wiki**; **hover preview** is HS2-only (embedded rig) |
+| **Anim Browser (all games)** | Optional: **XUnity Auto Translator** for translated names; thumbnail capture writes to `UserData/com.hs2.sandbox/anim_thumbnails/` |
+| **Anim Browser (HS2)** | Optional: **HS2Wiki**; **hover preview** (embedded stick-figure rig, Options → camera settings) |
 | **All window modules** | Optional: **Configuration Manager** for BepInEx keyboard shortcuts |
 
 ## What you do **not** need

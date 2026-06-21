@@ -66,8 +66,9 @@
 ### Anim Browser
 
 - **Shared code:** `src/AnimBrowser/`
-- **HS2 only:** **Hover preview** (`AnimPreviewStage`, embedded rig + GL renderer)
-- **KK/KKS:** No preview stage; otherwise same UI features
+- **HS2 only:** **Hover preview** (`AnimPreviewStage`, embedded rig + GL renderer; configurable camera in Options)
+- **All games:** **Thumbnail capture** → `UserData/com.hs2.sandbox/anim_thumbnails/`
+- **KK/KKS:** No preview stage; use captured PNGs or catalog placeholders
 
 ## Default deploy paths (development)
 

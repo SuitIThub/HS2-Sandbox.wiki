@@ -24,9 +24,13 @@
 - Use **Grid** for previews, **List** for fast name scanning
 - Open **Help** for in-game quick reference + HS2Wiki links
 
-## HS2 preview
+## HS2 hover preview
 
-On HS2, hover animation cards in grid view for optional **3D hover preview**. Not available on KKS/KK.
+On HS2, hover grid cards (or list rows) for an optional **stick-figure preview** — no scene character needed. Toggle and camera settings: **Options → Hover animation preview**. See [Thumbnails](Thumbnails) for hover vs captured PNGs.
+
+## Thumbnails
+
+Use **Capture thumbnail(s)…** in the content bar or **Options → Thumbnails** to save static PNGs for cards. Useful on KKS/KK where hover preview is unavailable.
 
 ---
 

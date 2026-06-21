@@ -13,6 +13,8 @@ Bundle related animations into **one card** with role buttons (m/f, in/loop/out)
 3. [Review panel](Review-Panel) opens — confirm gender/phase roles
 4. **Confirm** — animations share one tile
 
+Content bar also offers **Capture thumbnail(s)…** for checked cards and **Rename…** for a single selection.
+
 ## Ungroup
 
 Select grouped card → **Ungroup** — splits back to separate animations. Original Studio data unchanged.

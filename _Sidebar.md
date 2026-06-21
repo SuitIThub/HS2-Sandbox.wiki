@@ -40,6 +40,7 @@
 - [Grouping](Grouping)
 - [Merging categories](Merging-Categories)
 - [Review panel](Review-Panel)
+- [Thumbnails](Thumbnails)
 - [Characters & options](Characters-and-Options)
 
 ### Reference
