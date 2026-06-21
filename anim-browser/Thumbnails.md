@@ -1,5 +1,9 @@
 # Anim Browser — thumbnails
 
+![Thumbnail capture overlay with green frame over the animation](../images/anim-browser/ab-15-thumbnail-capture.png)
+
+> **Character → Walking & Running**: **Walking 1** applied to **Luna Clark** in the viewport; green crop frame with dimmed surround — **Capture 1 / 8: Walking 1** bar with **Capture**, **Skip**, **Auto-capture**, and **Cancel** (from **Options → Capture thumbnails…** or **Capture thumbnail…** in the content bar).
+
 Grid cards can show **captured PNG thumbnails** (static) or, on **HS2**, a **live stick-figure hover preview** when enabled. Captured images are stored separately from the game catalog — animation bundles are read-only.
 
 ## Stored thumbnails

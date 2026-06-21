@@ -1,10 +1,10 @@
-﻿# Pose Browser — thumbnails
+# Pose Browser — thumbnails
 
-![Thumbnail capture overlay with green frame](images/pose-browser/pb-15-thumbnail-overlay.png)
+![Thumbnail capture overlay with green frame](../images/pose-browser/pb-15-thumbnail-overlay.png)
 
 > Thumbnail capture: green crop frame over the character in T-pose; **Capture 1/1: T-Pose** bar with **Capture**, **Skip**, **Auto-capture**, and **Cancel**.
 
-![Group thumbnail capture with monocolor partner character](images/pose-browser/pb-16-group-thumbnail.gif)
+![Group thumbnail capture with monocolor partner character](../images/pose-browser/pb-16-group-thumbnail.gif)
 
 > **Group thumbnails…** on **Besties 02**: Luna Clark and Seraphina Clark stay posed together while the capture overlay frames the scene; the non-focus character appears in **magenta simple color**. The bar shows **Group thumb 1 / 2: Besties 02A** (then **Auto 2 / 2: Besties 02B**); **Auto-capture** writes thumbnails for **02A** and **02B** into the grid.
 

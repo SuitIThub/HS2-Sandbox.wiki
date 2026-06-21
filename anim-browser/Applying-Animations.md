@@ -1,10 +1,10 @@
-﻿# Anim Browser — applying animations
+# Anim Browser — applying animations
 
-![Grouped animation card with m/f and in/loop/out role buttons](images/anim-browser/ab-07-grouped-card.png)
+![Grouped animation card with m/f and in/loop/out role buttons](../images/anim-browser/ab-07-grouped-card.png)
 
 > Grouped card **Fast Loop** in **Group H → Cowgirl**: colored stick-figure preview with role buttons **f1**, **f2**, and **m**.
 
-![Click grouped card role button to apply variant](images/anim-browser/ab-08-apply-animation.gif)
+![Click grouped card role button to apply variant](../images/anim-browser/ab-08-apply-animation.gif)
 
 > **Group H → Cowgirl**: **Chars** pane (**f** Luna Clark, **f** Seraphina Clark, **m** John) — click **Fast Loop** role button (**f1** / **f2** / **m**); all three characters take the cowgirl pose in the viewport.
 

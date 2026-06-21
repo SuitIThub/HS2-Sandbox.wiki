@@ -1,6 +1,6 @@
-﻿# Anim Browser — characters & options
+# Anim Browser — characters & options
 
-![Characters priority pane and Options with UI scale](images/anim-browser/ab-14-characters-options.png)
+![Characters priority pane and Options with UI scale](../images/anim-browser/ab-14-characters-options.png)
 
 > **Options** (left): UI scale **1.00×**, card **280 px**, **Hover animation preview** on, preview camera **Front-side (45°)**, pitch **10°**, thumbnail capture buttons greyed (**0 listed**). **Characters** (right): **Luna Clark**, **Seraphina Clark**, **John** with **f** / **m** slot tags.
 

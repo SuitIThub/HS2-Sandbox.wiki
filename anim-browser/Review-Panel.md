@@ -1,8 +1,8 @@
-﻿# Anim Browser — review panel
+# Anim Browser — review panel
 
 Opens for every **group** or **merge** operation. Nothing saved until **Confirm**; **Cancel** discards all staged changes.
 
-![Merge review panel with gender and phase assignments](images/anim-browser/ab-13-review-panel.png)
+![Merge review panel with gender and phase assignments](../images/anim-browser/ab-13-review-panel.png)
 
 > **Review add to merge: Service** — section **Female Service 2 / Behind Handjob (6 groups)** with cards like **About To Begin** and **Fast Loop**; each row has **f** / **m** gender, **—** phase, and **Skip**; **Save as** rename fields and **Confirm** / **Cancel** at the bottom.
 

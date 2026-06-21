@@ -1,6 +1,6 @@
-﻿# Anim Browser — getting started
+# Anim Browser — getting started
 
-![Select character and apply animation from the grid](images/anim-browser/ab-04-first-apply.gif)
+![Select character and apply animation from the grid](../images/anim-browser/ab-04-first-apply.gif)
 
 > **Luna Clark** in T-pose in the viewport: **Character → Walking & Running** → click **Walking 1** (stick-figure hover preview on the card) — she begins walking.
 

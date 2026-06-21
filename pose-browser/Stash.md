@@ -1,8 +1,8 @@
-﻿# Pose Browser — pose stash
+# Pose Browser — pose stash
 
 Temporary **FK/IK clipboard** — does not create library files. Separate from **History** (automatic per-character undo).
 
-![Floating pose stash window beside Studio](images/pose-browser/pb-12-stash-float.png)
+![Floating pose stash window beside Studio](../images/pose-browser/pb-12-stash-float.png)
 
 > Floating **Stash** window with four saved entries for **Luna Clark** (timestamps), **Stash selected character** button, and **Auto-delete after apply** checkbox; **Dock** button in the title bar.
 

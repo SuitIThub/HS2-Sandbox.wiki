@@ -82,7 +82,7 @@ Do **not** name subfolder overview pages `Home.md` — that collides with the wi
 
 After reorganizing folders or renaming pages, run `.\scripts\fix-wiki-links.ps1` to rewrite internal links, then sync.
 
-Image paths stay relative to the wiki root: `images/pose-browser/pb-01-toolbar-icon.png`.
+Image paths are **relative to the markdown file**. Pages under `pose-browser/` or `anim-browser/` must use `../images/…` (e.g. `../images/anim-browser/ab-01-toolbar-icon.png`). Only root pages such as `Home.md` can use `images/…` directly.
 
 ## Adding screenshots
 

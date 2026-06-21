@@ -39,9 +39,9 @@ Use lowercase, hyphens, and a short topic slug: `pb-03-tag-filter.png`, `ab-07-g
 Each placeholder uses:
 
 ```markdown
-![Alt text](images/pose-browser/pb-XX-slug.png)
+![Alt text](../images/pose-browser/pb-XX-slug.png)
 
-> **Screenshot** (`pb-XX-slug.png`): What to show…
+> Descriptive caption matching what the screenshot shows…
 ```
 
 Until the file exists, GitHub Wiki shows a broken image icon — add the file under the matching folder and re-sync.
@@ -88,4 +88,4 @@ Until the file exists, GitHub Wiki shows a broken image icon — add the file un
 | `ab-12-tree-merge.gif` | [Merging-Categories](Merging-Categories) | **Gift Service** + **Male Service** → merge **Service** |
 | `ab-13-review-panel.png` | [Review-Panel](Review-Panel) | **Review add to merge: Service**, Behind Handjob groups |
 | `ab-14-characters-options.png` | [Characters-and-Options](Characters-and-Options) | Options + Characters panes side by side |
-| `ab-15-thumbnail-capture.png` | [Thumbnails](Thumbnails) | Capture overlay (optional — not yet added) |
+| `ab-15-thumbnail-capture.png` | [Thumbnails](Thumbnails) | Green capture frame, **Walking 1** on Luna Clark (optional — add when captured) |
