@@ -2,7 +2,7 @@
 
 ![Select character and apply animation from the grid](images/anim-browser/ab-04-first-apply.gif)
 
-> **GIF** (`ab-04-first-apply.gif`, ~5 s, loop): Studio workspace with one character selected → open Anim Browser → click sub-category → click animation → character plays animation. Show top-bar character summary updating if visible.
+> **Luna Clark** in T-pose in the viewport: **Character → Walking & Running** → click **Walking 1** (stick-figure hover preview on the card) — she begins walking.
 
 ## Basic workflow
 

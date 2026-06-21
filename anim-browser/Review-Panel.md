@@ -4,7 +4,7 @@ Opens for every **group** or **merge** operation. Nothing saved until **Confirm*
 
 ![Merge review panel with gender and phase assignments](images/anim-browser/ab-13-review-panel.png)
 
-> **Screenshot** (`ab-13-review-panel.png`): Docked **review** pane during a category merge or grid group — proposed cards under sub-category headings, **Gender** / **Phase** buttons, Skip / As singles / Confirm / Cancel. Show at least one editable row.
+> **Review add to merge: Service** — section **Female Service 2 / Behind Handjob (6 groups)** with cards like **About To Begin** and **Fast Loop**; each row has **f** / **m** gender, **—** phase, and **Skip**; **Save as** rename fields and **Confirm** / **Cancel** at the bottom.
 
 ## Controls
 

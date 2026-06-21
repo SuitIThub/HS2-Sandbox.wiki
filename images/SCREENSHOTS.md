@@ -71,20 +71,21 @@ Until the file exists, GitHub Wiki shows a broken image icon — add the file un
 
 ## Checklist (Anim Browser)
 
-| File | Wiki page |
-|------|-----------|
-| `ab-01-toolbar-icon.png` | [anim-browser/Home](Anim-Browser) |
-| `ab-02-full-layout.png` | [anim-browser/Home](Anim-Browser) |
-| `ab-03-hover-preview.gif` | [anim-browser/Home](Anim-Browser) (HS2) |
-| `ab-04-first-apply.gif` | [anim-browser/Getting-Started](Getting-Started) |
-| `ab-05-grid-vs-list.png` | [anim-browser/Browsing-and-Search](Browsing-and-Search) |
-| `ab-06-search-highlight.png` | [anim-browser/Browsing-and-Search](Browsing-and-Search) |
-| `ab-07-grouped-card.png` | [anim-browser/Applying-Animations](Applying-Animations) |
-| `ab-08-apply-animation.gif` | [anim-browser/Applying-Animations](Applying-Animations) |
-| `ab-09-controls-docked.png` | [anim-browser/Playback-Controls](Playback-Controls) |
-| `ab-10-controls-float.gif` | [anim-browser/Playback-Controls](Playback-Controls) |
-| `ab-11-group-selected.gif` | [anim-browser/Grouping](Grouping) |
-| `ab-12-tree-merge.png` | [anim-browser/Merging-Categories](Merging-Categories) |
-| `ab-13-review-panel.png` | [anim-browser/Review-Panel](Review-Panel) |
-| `ab-14-characters-pane.png` | [anim-browser/Characters-and-Options](Characters-and-Options) |
-| `ab-15-thumbnail-capture.png` | [anim-browser/Thumbnails](Thumbnails) — capture overlay (optional) |
+| File | Wiki page | Shows |
+|------|-----------|-------|
+| `ab-01-toolbar-icon.png` | [Anim-Browser](Anim-Browser) | Green active Anim Browser icon (white leaping runner) on left toolbar |
+| `ab-02-full-layout.png` | [Anim-Browser](Anim-Browser) | Main window, **Walking & Running**, 8 cards, Luna Clark |
+| `ab-03-hover-preview.gif` | [Anim-Browser](Anim-Browser) (HS2) | Stick-figure hover preview on **Running 1** / **Walking 1** |
+| `ab-04-first-apply.gif` | [Getting-Started](Getting-Started) | T-pose → **Walking 1** → Luna walks |
+| `ab-05-grid.png` | [Browsing-and-Search](Browsing-and-Search) | Grid view, **Walking & Running**, props on Walking 3/4 |
+| `ab-05-list.png` | [Browsing-and-Search](Browsing-and-Search) | List view, same category, **Walking 1** selected |
+| `ab-06-search-highlight.png` | [Browsing-and-Search](Browsing-and-Search) | Search **Walk** in **hooh Animations 2020 → Actions** |
+| `ab-07-grouped-card.png` | [Applying-Animations](Applying-Animations) | **Fast Loop** grouped card, **f1** / **f2** / **m** buttons |
+| `ab-08-apply-animation.gif` | [Applying-Animations](Applying-Animations) | **Cowgirl** + Chars pane → apply group pose |
+| `ab-09-docked-controls.png` | [Playback-Controls](Playback-Controls) | Docked Controls, **Fast Loop**, three characters |
+| `ab-10-floating-controls.gif` | [Playback-Controls](Playback-Controls) | Floating Controls at 2.13×, main window closed |
+| `ab-11-group-selected.gif` | [Grouping](Grouping) | Two **About To Begin** → Group Review |
+| `ab-12-tree-merge.gif` | [Merging-Categories](Merging-Categories) | **Gift Service** + **Male Service** → merge **Service** |
+| `ab-13-review-panel.png` | [Review-Panel](Review-Panel) | **Review add to merge: Service**, Behind Handjob groups |
+| `ab-14-characters-options.png` | [Characters-and-Options](Characters-and-Options) | Options + Characters panes side by side |
+| `ab-15-thumbnail-capture.png` | [Thumbnails](Thumbnails) | Capture overlay (optional — not yet added) |

@@ -1,12 +1,16 @@
 ﻿# Anim Browser — browsing & search
 
-![Grid view and list view of the same sub-category](images/anim-browser/ab-05-grid-vs-list.png)
+![Grid view of Walking and Running animations](images/anim-browser/ab-05-grid.png)
 
-> **Screenshot** (`ab-05-grid-vs-list.png`): Same sub-category shown twice — **Grid** (thumbnails) and **List** (text rows). Toggle button state visible in top bar for each crop, or side-by-side composite.
+> **Grid** view, **Walking & Running**: thumbnail cards for **Running 1** / **Running 2** and **Walking 1**–**Walking 4** (umbrella on **Walking 3**, serving tray on **Walking 4**); **Walking 1** selected.
+
+![List view of the same Walking and Running category](images/anim-browser/ab-05-list.png)
+
+> **List** view, same category: eight named rows (**Running 1** … **Walking 6**); **Walking 1** selected; top bar shows **List** instead of **Grid**.
 
 ![Search highlighting matching animation names](images/anim-browser/ab-06-search-highlight.png)
 
-> **Screenshot** (`ab-06-search-highlight.png`): Search box with a partial query; matching animation names highlighted in grid or list. Optional: sub-category name match with dimmed non-matching cards.
+> Search **Walk** under **hooh Animations 2020 → Actions**: three matches (**Happy Walk**, **Walk**, **Walking**) with empty placeholder cards; **1 selected**.
 
 ## Category tree
 

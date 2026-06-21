@@ -1,8 +1,8 @@
 ﻿# Anim Browser — characters & options
 
-![Characters priority pane and Options with UI scale](images/anim-browser/ab-14-characters-pane.png)
+![Characters priority pane and Options with UI scale](images/anim-browser/ab-14-characters-options.png)
 
-> Split view: **Characters** pane with priority list and ↑/↓ reorder; **Options** pane with UI scale, card size, hover preview, and thumbnail capture buttons.
+> **Options** (left): UI scale **1.00×**, card **280 px**, **Hover animation preview** on, preview camera **Front-side (45°)**, pitch **10°**, thumbnail capture buttons greyed (**0 listed**). **Characters** (right): **Luna Clark**, **Seraphina Clark**, **John** with **f** / **m** slot tags.
 
 ## Characters pane
 

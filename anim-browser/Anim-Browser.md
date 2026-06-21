@@ -10,11 +10,9 @@ Browse Studio's **animation catalog**, apply animations, reorganize categories, 
 
 Open from the **anim icon** on the Studio left toolbar.
 
-> Screenshot/GIF assets: [`images/SCREENSHOTS.md`](images/SCREENSHOTS.md) — placeholders below mark missing files until uploaded to the wiki repo.
+![Anim Browser toggle on the Studio left toolbar](images/anim-browser/ab-01-toolbar-icon.png)
 
-![Anim Browser icon on the Studio left toolbar](images/anim-browser/ab-01-toolbar-icon.png)
-
-> **Screenshot** (`ab-01-toolbar-icon.png`): Studio left sidebar with the **anim icon** visible. Crop on the toolbar; highlight the anim icon if annotating.
+> Studio left toolbar: **Anim Browser** toggle — white leaping-runner icon on a **green** square when active (second row, right column). Not the green falling-person **Pose Browser** icon further down the bar.
 
 ## Table of contents
 
@@ -59,7 +57,7 @@ Read this guide in order, or jump to a topic:
 
 ![Anim Browser main window layout](images/anim-browser/ab-02-full-layout.png)
 
-> **Screenshot** (`ab-02-full-layout.png`): Main window with category tree (one group expanded), animation grid, top bar (Grid/List, Controls, search, character summary). Optional: Controls pane docked on the right.
+> Main window with **Character → Walking & Running** selected: eight animation cards (`Running 1`–`Running 2`, `Walking 1`–`Walking 4`, …), top bar (**Grid**, **Controls**, search, **Character: Luna Clark**), and content bar (**1 selected**, **Capture thumbnail…**).
 
 ## HS2 hover preview
 
@@ -77,7 +75,7 @@ Stored PNG thumbnails (see [Thumbnails](Thumbnails)) show when not hovering. KKS
 
 ![HS2 hover preview on an animation card](images/anim-browser/ab-03-hover-preview.gif)
 
-> **GIF** (`ab-03-hover-preview.gif`, HS2 only, ~4 s, loop): Grid view; move cursor over an animation card without clicking. Show the embedded rig preview appearing/updating on hover, then moving to another card. Capture at readable UI scale.
+> **Walking & Running** grid (HS2): hovering **Running 1** or **Walking 1** shows a cyan stick-figure preview on the card; other cards keep Luna Clark thumbnails (umbrella on **Walking 3**, serving tray on **Walking 4**) — **Luna Clark** stands in the viewport beside the browser.
 
 ## Keyboard shortcuts
 

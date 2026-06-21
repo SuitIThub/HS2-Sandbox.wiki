@@ -2,11 +2,11 @@
 
 ![Grouped animation card with m/f and in/loop/out role buttons](images/anim-browser/ab-07-grouped-card.png)
 
-> **Screenshot** (`ab-07-grouped-card.png`): A **grouped card** in the grid with role buttons visible (**m** / **f**, or **in** / **loop** / **out**, or numbered variants). Hover tooltip showing original Studio name is a plus.
+> Grouped card **Fast Loop** in **Group H → Cowgirl**: colored stick-figure preview with role buttons **f1**, **f2**, and **m**.
 
 ![Click grouped card role button to apply variant](images/anim-browser/ab-08-apply-animation.gif)
 
-> **GIF** (`ab-08-apply-animation.gif`, ~4 s): Two characters selected; click a grouped card’s **m** or **f** button (or a single animation tile) — both receive the correct variant. Show paired animation starting.
+> **Group H → Cowgirl**: **Chars** pane (**f** Luna Clark, **f** Seraphina Clark, **m** John) — click **Fast Loop** role button (**f1** / **f2** / **m**); all three characters take the cowgirl pose in the viewport.
 
 ## Single click apply
 
