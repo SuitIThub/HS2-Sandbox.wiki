@@ -18,11 +18,11 @@ HS2-Sandbox can be installed in two ways — **but not both at once** for the sa
 
 ## Split modules: `HS2Sandbox.*.dll`
 
-Each feature is its **own BepInEx plugin** with its own GUID and icon.
+Each feature is its **own BepInEx plugin** with its own GUID.
 
 | Pros | Cons |
 |------|------|
-| Install only what you need | More files (DLL + icon per module) |
+| Install only what you need | One DLL per module |
 | Independent updates per module | Multiple sidebar buttons |
 | Anim Browser available | Slightly more setup |
 
@@ -60,7 +60,7 @@ SearchBarManager has **no** sidebar button. In theory you can add it alongside o
 
 1. Close Studio.
 2. Remove **`HS2SandboxPlugin.dll`** from `BepInEx/plugins/`.
-3. Install desired **`HS2Sandbox.*.dll`** files + icons.
+3. Install desired **`HS2Sandbox.*.dll`** files.
 4. Config under `BepInEx/config/com.hs2.sandbox/` stays mostly compatible.
 5. Launch Studio and check the log.
 

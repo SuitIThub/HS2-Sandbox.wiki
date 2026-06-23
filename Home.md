@@ -17,7 +17,7 @@ HS2-Sandbox bundles Studio workflow tools: pose and animation libraries, automat
 ## Quick start
 
 1. Check [Requirements](Requirements) (BepInEx, HS2API/KKAPI/KKSAPI)
-2. Follow [Installation](Installation) — copy DLLs and icons to `BepInEx/plugins/`
+2. Follow [Installation](Installation) — copy DLLs to `BepInEx/plugins/`
 3. Launch Studio — most modules appear as **icons on the left sidebar**
 4. Open the module guide you need (see below)
 
