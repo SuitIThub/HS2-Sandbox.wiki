@@ -22,12 +22,6 @@ BepInEx/plugins/HS2-Sandbox/
 
 Subfolders are fine — BepInEx loads recursively. Toolbar icons ship inside each DLL — nothing extra to copy.
 
-### Alternative: All-in-one (HS2, legacy)
-
-**`HS2SandboxPlugin.dll`** bundles CopyScript, Timeline, Son Scale, Notebook, Pose Browser, SearchBarManager, and Workspace Tree Lock in **one** DLL.
-
-→ See [All-in-one vs split modules](All-in-One-vs-Split-Modules) — do **not** load it together with split DLLs for the same features.
-
 ## 3. Game-specific DLL names
 
 | Game | Pose Browser | Anim Browser |
@@ -63,7 +57,6 @@ Details: [Supported games & modules](Supported-Games-and-Modules)
 - [ ] BepInEx 5 installed
 - [ ] Correct game API present
 - [ ] Correct DLL(s) for your game
-- [ ] No all-in-one + duplicate split modules
 - [ ] CopyScript server running (only if using CopyScript)
 
 → Module manuals: [Home](Home)

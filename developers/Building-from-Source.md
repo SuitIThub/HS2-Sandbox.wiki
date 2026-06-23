@@ -36,8 +36,6 @@ Or interactively:
 - 8 HS2 modules under `targets/HS2/`
 - Pose Browser + Anim Browser for HS2, KKS, KK
 
-All-in-one (`_deprecated/HS2SandboxPlugin.csproj`) is **not** in the solution.
-
 ## Build outputs
 
 | Target | Path |
